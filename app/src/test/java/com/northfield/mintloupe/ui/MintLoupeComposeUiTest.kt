@@ -19,6 +19,7 @@ import com.northfield.mintloupe.data.local.MintLoupeDatabase
 import com.northfield.mintloupe.ui.theme.MintLoupeTheme
 import kotlinx.coroutines.Dispatchers
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -105,10 +106,15 @@ class MintLoupeComposeUiTest {
         composeRule.onNodeWithTag("btn_ai_inspect")
             .performScrollTo()
             .performSemanticsAction(SemanticsActions.OnClick)
-        composeRule.waitUntil(timeoutMillis = 5_000) {
-            vm.uiState.value.workbench.latestAiResult != null
-        }
         composeRule.waitForIdle()
+        val afterClick = vm.uiState.value
+        assertNotNull(
+            "Expected latestAiResult != null, got isPro=${afterClick.isProActive}, " +
+                "inspecting=${afterClick.workbench.isAiInspecting}, " +
+                "sheet=${afterClick.workbench.showSettingsSheet}, " +
+                "route=${afterClick.workbench.activeRoute}, snack=${vm.snackbar.value}",
+            afterClick.workbench.latestAiResult,
+        )
         composeRule.onNodeWithTag("ai_result_source_badge").assertIsDisplayed()
         composeRule.onNodeWithTag("btn_close_ai_dialog")
             .performSemanticsAction(SemanticsActions.OnClick)
