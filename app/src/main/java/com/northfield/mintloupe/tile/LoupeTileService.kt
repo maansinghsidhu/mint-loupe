@@ -1,5 +1,6 @@
 package com.northfield.mintloupe.tile
 
+import android.annotation.SuppressLint
 import android.app.PendingIntent
 import android.content.Intent
 import android.os.Build
@@ -16,6 +17,7 @@ class LoupeTileService : TileService() {
         }
     }
 
+    @SuppressLint("StartActivityAndCollapseDeprecated")
     override fun onClick() {
         super.onClick()
         val intent = Intent(this, MainActivity::class.java).apply {
@@ -31,6 +33,7 @@ class LoupeTileService : TileService() {
             )
             startActivityAndCollapse(pendingIntent)
         } else {
+            // PendingIntent overload requires API 34+; Intent overload is needed on API 26-33.
             @Suppress("DEPRECATION")
             startActivityAndCollapse(intent)
         }
