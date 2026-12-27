@@ -51,9 +51,7 @@ class CloudSyncRepository(private val context: Context) {
             }
             return
         }
-        val auth = runCatching {
-            FirebaseAuth.getInstance().apply { tenantId = BuildConfig.FIREBASE_TENANT_ID }
-        }.getOrNull()
+        val auth = runCatching { tenantAuth() }.getOrNull()
         val user = auth?.currentUser
         _state.update {
             it.copy(
@@ -95,7 +93,7 @@ class CloudSyncRepository(private val context: Context) {
             val result = credentialManager.getCredential(activity, request)
             val tokenCred = GoogleIdTokenCredential.createFrom(result.credential.data)
             val firebaseCred = GoogleAuthProvider.getCredential(tokenCred.idToken, null)
-            val auth = FirebaseAuth.getInstance().apply { tenantId = BuildConfig.FIREBASE_TENANT_ID }
+            val auth = tenantAuth()
             val authResult = withContext(Dispatchers.IO) {
                 auth.signInWithCredential(firebaseCred).await()
             }
@@ -116,9 +114,7 @@ class CloudSyncRepository(private val context: Context) {
 
     fun signOut() {
         if (FirebaseApp.getApps(appContext).isNotEmpty()) {
-            runCatching {
-                FirebaseAuth.getInstance().apply { tenantId = BuildConfig.FIREBASE_TENANT_ID }.signOut()
-            }
+            runCatching { tenantAuth().signOut() }
         }
         _state.update {
             it.copy(
@@ -134,7 +130,7 @@ class CloudSyncRepository(private val context: Context) {
             if (FirebaseApp.getApps(appContext).isEmpty()) {
                 return@withContext Result.failure(IllegalStateException("Cloud sync requires Firebase config"))
             }
-            val auth = FirebaseAuth.getInstance().apply { tenantId = BuildConfig.FIREBASE_TENANT_ID }
+            val auth = tenantAuth()
             val uid = auth.currentUser?.uid
                 ?: return@withContext Result.failure(IllegalStateException("Sign in first to sync"))
 
@@ -183,6 +179,9 @@ class CloudSyncRepository(private val context: Context) {
                 }
             }
         }
+
+    private fun tenantAuth(): FirebaseAuth =
+        FirebaseAuth.getInstance().apply { setTenantId(BuildConfig.FIREBASE_TENANT_ID) }
 
     private fun recordToFirestorePayload(record: SpecimenRecord): Map<String, Any> = mapOf(
         "id" to record.id,
