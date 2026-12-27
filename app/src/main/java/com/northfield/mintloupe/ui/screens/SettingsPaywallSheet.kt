@@ -176,7 +176,7 @@ fun SettingsPaywallSheet(
                     )
                 }
                 Switch(
-                    checked = state.preferences.debugProPreview,
+                    checked = state.billing.debugProPreview,
                     onCheckedChange = viewModel::setDebugProPreview,
                     modifier = Modifier.testTag("switch_debug_pro"),
                 )

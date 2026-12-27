@@ -193,7 +193,7 @@ private fun StudioInstrumentTopBar(
                 ) {
                     val badgeText = when {
                         state.billing.hasPlayProEntitlement -> stringResource(R.string.badge_pro_active)
-                        state.preferences.debugProPreview -> stringResource(R.string.badge_pro_preview)
+                        state.billing.debugProPreview -> stringResource(R.string.badge_pro_preview)
                         else -> stringResource(R.string.badge_free)
                     }
                     Surface(

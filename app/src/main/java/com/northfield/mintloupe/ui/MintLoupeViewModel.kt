@@ -90,7 +90,7 @@ data class MintLoupeUiState(
         get() = catalog.firstOrNull { it.id == workbench.selectedSeriesId } ?: catalog.first()
 
     val isProActive: Boolean
-        get() = billing.isProActive || preferences.debugProPreview
+        get() = billing.isProActive
 
     val meltCalculation: MeltCalculation
         get() = NumismaticEngine.calculateMeltValue(
@@ -128,6 +128,15 @@ class MintLoupeViewModel @JvmOverloads constructor(
     private val _snackbar = MutableStateFlow<String?>(null)
     val snackbar: StateFlow<String?> = _snackbar.asStateFlow()
 
+    init {
+        viewModelScope.launch {
+            val prefs = container.preferencesRepository.current()
+            if (prefs.debugProPreview) {
+                container.billingRepository.setDebugProPreview(true)
+            }
+        }
+    }
+
     val uiState: StateFlow<MintLoupeUiState> = combine(
         combine(
             workbenchFlow,
@@ -143,7 +152,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
         MintLoupeUiState(
             workbench = wb,
             preferences = prefs,
-            billing = bill.copy(debugProPreview = prefs.debugProPreview),
+            billing = bill,
             cloudAuth = cloud,
             specimens = specs,
             verifiedVarieties = vars,
