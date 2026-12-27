@@ -165,6 +165,7 @@ dependencies {
     implementation(libs.googleid)
 
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.guava.android)
     implementation(libs.kotlinx.serialization.json)
 
     testImplementation(libs.junit)
