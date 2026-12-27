@@ -339,6 +339,7 @@ fun LoupeScreen(
                 )
             }
         }
+        Spacer(Modifier.height(16.dp))
     }
 
     wb.latestAiResult?.let { aiResult ->

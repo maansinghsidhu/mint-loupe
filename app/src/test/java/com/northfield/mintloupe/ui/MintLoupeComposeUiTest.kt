@@ -95,7 +95,10 @@ class MintLoupeComposeUiTest {
         composeRule.waitForIdle()
 
         composeRule.onNodeWithTag("nav_loupe").performClick()
-        composeRule.onNodeWithTag("btn_ai_inspect").performScrollTo().performClick()
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("btn_ai_inspect")
+            .performScrollTo()
+            .performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitUntil(timeoutMillis = 5_000) {
             Thread.sleep(15)
             vm.uiState.value.workbench.latestAiResult != null
