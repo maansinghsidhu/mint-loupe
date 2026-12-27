@@ -6,9 +6,11 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.northfield.mintloupe.AppContainer
+import com.northfield.mintloupe.BuildConfig
 import com.northfield.mintloupe.MintLoupeApp
 import com.northfield.mintloupe.data.billing.BillingState
 import com.northfield.mintloupe.data.firebase.CloudAuthState
@@ -21,6 +23,7 @@ import com.northfield.mintloupe.domain.NumismaticEngine
 import com.northfield.mintloupe.domain.OpticalFilterMode
 import com.northfield.mintloupe.domain.SpecimenKind
 import com.northfield.mintloupe.domain.SpecimenRecord
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -29,6 +32,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.util.Locale
 import java.util.UUID
@@ -131,8 +136,11 @@ class MintLoupeViewModel @JvmOverloads constructor(
     init {
         viewModelScope.launch {
             val prefs = container.preferencesRepository.current()
-            if (prefs.debugProPreview) {
+            if (BuildConfig.DEBUG && prefs.debugProPreview) {
                 container.billingRepository.setDebugProPreview(true)
+            }
+            if (prefs.selectedSeriesId != workbenchFlow.value.selectedSeriesId) {
+                selectSeries(prefs.selectedSeriesId)
             }
         }
     }
@@ -365,6 +373,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun setDebugProPreview(enabled: Boolean) {
+        if (!BuildConfig.DEBUG) return
         container.billingRepository.setDebugProPreview(enabled)
         viewModelScope.launch {
             container.preferencesRepository.setDebugProPreview(enabled)
@@ -468,6 +477,34 @@ class MintLoupeViewModel @JvmOverloads constructor(
                     workbenchFlow.update { it.copy(latestExportFile = file) }
                     onReady(file, "application/pdf")
                 }
+        }
+    }
+
+    fun importBackupUri(uri: Uri, successFormat: String, errorMsg: String) {
+        viewModelScope.launch {
+            val boundedBytes = withContext(Dispatchers.IO) {
+                runCatching {
+                    getApplication<Application>().contentResolver.openInputStream(uri)?.use { stream ->
+                        val maxAllowed = NumismaticEngine.MAX_IMPORT_BYTES
+                        val buffer = ByteArray(8192)
+                        val out = ByteArrayOutputStream()
+                        while (true) {
+                            val read = stream.read(buffer)
+                            if (read <= 0) break
+                            if (out.size() + read > maxAllowed) {
+                                return@use null
+                            }
+                            out.write(buffer, 0, read)
+                        }
+                        out.toByteArray()
+                    }
+                }.getOrNull()
+            }
+            if (boundedBytes == null) {
+                postMessage(errorMsg)
+                return@launch
+            }
+            importBackupBytes(boundedBytes, successFormat, errorMsg)
         }
     }
 

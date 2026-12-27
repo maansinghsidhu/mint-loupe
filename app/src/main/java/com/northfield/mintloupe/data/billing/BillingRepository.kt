@@ -16,6 +16,7 @@ import com.android.billingclient.api.QueryPurchasesParams
 import com.android.billingclient.api.acknowledgePurchase
 import com.android.billingclient.api.queryProductDetails
 import com.android.billingclient.api.queryPurchasesAsync
+import com.northfield.mintloupe.BuildConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -181,6 +182,7 @@ class BillingRepository(
     }
 
     fun setDebugProPreview(enabled: Boolean) {
+        if (!BuildConfig.DEBUG) return
         _state.update { it.copy(debugProPreview = enabled) }
     }
 

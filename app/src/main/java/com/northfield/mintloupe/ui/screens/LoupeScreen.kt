@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -31,6 +32,7 @@ import androidx.compose.material.icons.filled.FlashOff
 import androidx.compose.material.icons.filled.FlashOn
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -66,6 +68,7 @@ import com.northfield.mintloupe.ui.MintLoupeUiState
 import com.northfield.mintloupe.ui.MintLoupeViewModel
 import com.northfield.mintloupe.ui.components.CameraMacroPreview
 import com.northfield.mintloupe.ui.components.LoupeReticleCanvas
+import com.northfield.mintloupe.ui.theme.BrassDarkPrimary
 import kotlin.math.roundToInt
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -137,42 +140,46 @@ fun LoupeScreen(
                         .testTag("loupe_reticle_canvas"),
                 )
 
-                // Top-left zoom/angle badge inside stage
+                // Top bar inside stage: zoom/angle badge + torch toggle with non-overlapping clearance
                 Row(
                     modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .padding(12.dp)
-                        .clip(RoundedCornerShape(12.dp))
-                        .background(Color(0xCC101413))
-                        .padding(horizontal = 10.dp, vertical = 6.dp),
+                        .align(Alignment.TopCenter)
+                        .fillMaxWidth()
+                        .padding(8.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(
-                        text = stringResource(R.string.loupe_zoom_label, wb.zoomLevel.roundToInt()),
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.primary,
-                    )
-                    Spacer(Modifier.width(8.dp))
-                    Text(
-                        text = stringResource(R.string.loupe_raking_angle_label, wb.rakingAngleDeg),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = Color(0xFFF2EFE7),
-                    )
-                }
+                    Row(
+                        modifier = Modifier
+                            .weight(1f, fill = false)
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(Color(0xCC101413))
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = stringResource(R.string.loupe_zoom_label, wb.zoomLevel.roundToInt()),
+                            style = MaterialTheme.typography.labelLarge,
+                            color = BrassDarkPrimary,
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            text = stringResource(R.string.loupe_raking_angle_label, wb.rakingAngleDeg),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = Color(0xFFF2EFE7),
+                        )
+                    }
 
-                // Top-right torch toggle
-                IconButton(
-                    onClick = viewModel::toggleTorch,
-                    modifier = Modifier
-                        .align(Alignment.TopEnd)
-                        .padding(8.dp)
-                        .testTag("btn_torch"),
-                ) {
-                    Icon(
-                        imageVector = if (wb.torchEnabled) Icons.Default.FlashOn else Icons.Default.FlashOff,
-                        contentDescription = stringResource(R.string.cd_toggle_torch),
-                        tint = if (wb.torchEnabled) MaterialTheme.colorScheme.primary else Color(0xFFF2EFE7),
-                    )
+                    IconButton(
+                        onClick = viewModel::toggleTorch,
+                        modifier = Modifier.testTag("btn_torch"),
+                    ) {
+                        Icon(
+                            imageVector = if (wb.torchEnabled) Icons.Default.FlashOn else Icons.Default.FlashOff,
+                            contentDescription = stringResource(R.string.cd_toggle_torch),
+                            tint = if (wb.torchEnabled) BrassDarkPrimary else Color(0xFFF2EFE7),
+                        )
+                    }
                 }
 
                 // Bottom camera permission or live indicator
@@ -198,6 +205,7 @@ fun LoupeScreen(
                     if (!hasCameraPermission) {
                         TextButton(
                             onClick = { permissionLauncher.launch(Manifest.permission.CAMERA) },
+                            colors = ButtonDefaults.textButtonColors(contentColor = BrassDarkPrimary),
                             modifier = Modifier.testTag("btn_enable_camera"),
                         ) {
                             Icon(Icons.Default.CameraAlt, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -303,7 +311,7 @@ fun LoupeScreen(
                 onClick = { viewModel.logQuickFrameFromLoupe(capturedMsg) },
                 modifier = Modifier
                     .weight(1f)
-                    .height(50.dp)
+                    .heightIn(min = 50.dp)
                     .testTag("btn_log_frame"),
             ) {
                 Icon(Icons.Default.BookmarkAdd, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -316,7 +324,7 @@ fun LoupeScreen(
                 enabled = !wb.isAiInspecting,
                 modifier = Modifier
                     .weight(1.2f)
-                    .height(50.dp)
+                    .heightIn(min = 50.dp)
                     .testTag("btn_ai_inspect"),
             ) {
                 if (wb.isAiInspecting) {
@@ -335,7 +343,6 @@ fun LoupeScreen(
                     } else {
                         stringResource(R.string.loupe_ai_inspect_btn)
                     },
-                    maxLines = 2,
                 )
             }
         }

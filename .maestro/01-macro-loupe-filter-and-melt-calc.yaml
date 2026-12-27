@@ -1,0 +1,28 @@
+appId: com.northfield.mintloupe
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "loupe_reticle_canvas"
+- tapOn:
+    id: "zoom_8x"
+- tapOn:
+    id: "filter_negative_invert"
+- takeScreenshot: "01-loupe-8x-invert"
+- tapOn:
+    id: "nav_bullion"
+- assertVisible:
+    id: "txt_melt_usd"
+- scrollUntilVisible:
+    element:
+      id: "preset_gold_eagle_1oz"
+    direction: DOWN
+- tapOn:
+    id: "preset_gold_eagle_1oz"
+- scrollUntilVisible:
+    element:
+      id: "txt_melt_usd"
+    direction: UP
+- assertVisible:
+    text: ".*2650.*"
+- takeScreenshot: "01-bullion-gold-melt"

@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -33,6 +34,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.unit.dp
+import com.northfield.mintloupe.BuildConfig
 import com.northfield.mintloupe.R
 import com.northfield.mintloupe.data.billing.BillingProducts
 import com.northfield.mintloupe.ui.MintLoupeUiState
@@ -106,7 +108,7 @@ fun SettingsPaywallSheet(
                         onClick = { viewModel.launchBillingPlan(activity, BillingProducts.PRO_YEARLY) },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(48.dp)
+                            .heightIn(min = 48.dp)
                             .testTag("btn_plan_yearly"),
                     ) {
                         Text(
@@ -119,7 +121,7 @@ fun SettingsPaywallSheet(
                         onClick = { viewModel.launchBillingPlan(activity, BillingProducts.PRO_MONTHLY) },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(48.dp)
+                            .heightIn(min = 48.dp)
                             .testTag("btn_plan_monthly"),
                     ) {
                         Text(
@@ -132,7 +134,7 @@ fun SettingsPaywallSheet(
                         onClick = { viewModel.launchBillingPlan(activity, BillingProducts.PRO_LIFETIME) },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(48.dp)
+                            .heightIn(min = 48.dp)
                             .testTag("btn_plan_lifetime"),
                     ) {
                         Text(
@@ -161,31 +163,33 @@ fun SettingsPaywallSheet(
                 }
             }
 
-            // Debug / Test Pro Preview Switch
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Column(modifier = Modifier.weight(1f).padding(end = 12.dp)) {
-                    Text(
-                        text = stringResource(R.string.settings_debug_pro_preview),
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                    Text(
-                        text = stringResource(R.string.settings_debug_pro_desc),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+            if (BuildConfig.DEBUG) {
+                // Debug / Test Pro Preview Switch (disabled in Play release builds)
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(modifier = Modifier.weight(1f).padding(end = 12.dp)) {
+                        Text(
+                            text = stringResource(R.string.settings_debug_pro_preview),
+                            style = MaterialTheme.typography.titleMedium,
+                        )
+                        Text(
+                            text = stringResource(R.string.settings_debug_pro_desc),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Switch(
+                        checked = state.billing.debugProPreview,
+                        onCheckedChange = viewModel::setDebugProPreview,
+                        modifier = Modifier.testTag("switch_debug_pro"),
                     )
                 }
-                Switch(
-                    checked = state.billing.debugProPreview,
-                    onCheckedChange = viewModel::setDebugProPreview,
-                    modifier = Modifier.testTag("switch_debug_pro"),
-                )
-            }
 
-            HorizontalDivider()
+                HorizontalDivider()
+            }
 
             // Material You Dynamic Color Toggle
             Row(
@@ -234,7 +238,7 @@ fun SettingsPaywallSheet(
                         onClick = { viewModel.signInWithGoogle(activity) },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(48.dp)
+                            .heightIn(min = 48.dp)
                             .testTag("btn_google_signin"),
                     ) {
                         Text(stringResource(R.string.settings_cloud_signin_btn))
@@ -244,7 +248,7 @@ fun SettingsPaywallSheet(
                         onClick = viewModel::signOutCloud,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(48.dp)
+                            .heightIn(min = 48.dp)
                             .testTag("btn_google_signout"),
                     ) {
                         Text(stringResource(R.string.settings_cloud_signout_btn))

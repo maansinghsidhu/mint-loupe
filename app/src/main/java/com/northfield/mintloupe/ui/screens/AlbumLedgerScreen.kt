@@ -11,7 +11,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
@@ -78,13 +78,7 @@ fun AlbumLedgerScreen(
         contract = ActivityResultContracts.OpenDocument(),
     ) { uri ->
         if (uri != null) {
-            runCatching {
-                context.contentResolver.openInputStream(uri)?.use { stream ->
-                    stream.readBytes()
-                }
-            }.getOrNull()?.let { bytes ->
-                viewModel.importBackupBytes(bytes, importSuccessFmt, importErrorMsg)
-            }
+            viewModel.importBackupUri(uri, importSuccessFmt, importErrorMsg)
         }
     }
 
@@ -267,7 +261,7 @@ fun AlbumLedgerScreen(
                         Button(
                             onClick = { viewModel.navigateTo(MintRoute.GRADE) },
                             modifier = Modifier
-                                .height(48.dp)
+                                .heightIn(min = 48.dp)
                                 .testTag("btn_empty_open_grade"),
                         ) {
                             Text(stringResource(R.string.album_empty_cta))

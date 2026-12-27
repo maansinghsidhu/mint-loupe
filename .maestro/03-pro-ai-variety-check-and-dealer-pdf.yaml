@@ -1,0 +1,53 @@
+appId: com.northfield.mintloupe
+---
+- launchApp:
+    clearState: true
+# Save a specimen first so Dealer PDF has real inventory data
+- tapOn:
+    id: "nav_grade"
+- scrollUntilVisible:
+    element:
+      id: "btn_save_specimen"
+    direction: DOWN
+- tapOn:
+    id: "btn_save_specimen"
+- assertVisible:
+    id: "txt_album_count"
+# Enable Debug Pro Preview via Settings bottom sheet
+- tapOn:
+    id: "btn_settings"
+- scrollUntilVisible:
+    element:
+      id: "switch_debug_pro"
+    direction: DOWN
+- tapOn:
+    id: "switch_debug_pro"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_settings"
+    direction: UP
+- tapOn:
+    id: "btn_close_settings"
+# Run Pro AI Variety Check in Loupe
+- tapOn:
+    id: "nav_loupe"
+- scrollUntilVisible:
+    element:
+      id: "btn_ai_inspect"
+    direction: DOWN
+- tapOn:
+    id: "btn_ai_inspect"
+- assertVisible:
+    id: "ai_result_source_badge"
+- takeScreenshot: "03-pro-ai-variety-dialog"
+- tapOn:
+    id: "btn_close_ai_dialog"
+# Generate Dealer PDF Sheet in Album
+- tapOn:
+    id: "nav_album"
+- tapOn:
+    id: "btn_export_pdf"
+- takeScreenshot: "03-dealer-pdf-export"
+- pressKey: back
+- assertVisible:
+    id: "txt_album_count"
