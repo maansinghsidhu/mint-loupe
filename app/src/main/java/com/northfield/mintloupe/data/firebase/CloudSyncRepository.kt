@@ -10,6 +10,7 @@ import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.GoogleAuthProvider
+import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.SetOptions
 import com.northfield.mintloupe.BuildConfig
@@ -150,27 +151,9 @@ class CloudSyncRepository(private val context: Context) {
                     .collection("items")
 
                 localSpecimens.forEach { record ->
-                    val payload = mapOf(
-                        "id" to record.id,
-                        "title" to record.title,
-                        "seriesId" to record.seriesId,
-                        "mintMark" to record.mintMark,
-                        "year" to record.year,
-                        "kind" to record.kind.name,
-                        "sheldonGrade" to record.sheldonGrade,
-                        "metalSymbol" to record.metalSymbol,
-                        "grossWeightGrams" to record.grossWeightGrams,
-                        "netPurity" to record.netPurity,
-                        "meltValueUsd" to record.meltValueUsd,
-                        "filterUsed" to record.filterUsed.name,
-                        "zoomLevel" to record.zoomLevel.toDouble(),
-                        "rakingAngleDeg" to record.rakingAngleDeg,
-                        "notes" to record.notes,
-                        "varietyCode" to record.varietyCode,
-                        "varietyVerified" to record.varietyVerified,
-                        "updatedAtEpochMs" to record.updatedAtEpochMs,
-                    )
-                    itemsRef.document(record.id).set(payload, SetOptions.merge()).await()
+                    itemsRef.document(record.id)
+                        .set(recordToFirestorePayload(record), SetOptions.merge())
+                        .await()
                 }
 
                 val remoteSnap = itemsRef.get().await()
@@ -180,30 +163,7 @@ class CloudSyncRepository(private val context: Context) {
                     val remoteUpdated = doc.getLong("updatedAtEpochMs") ?: 0L
                     val existing = mergedById[id]
                     if (existing == null || remoteUpdated > existing.updatedAtEpochMs) {
-                        mergedById[id] = SpecimenRecord(
-                            id = id,
-                            title = doc.getString("title") ?: "Synced Specimen",
-                            seriesId = doc.getString("seriesId") ?: "morgan_dollar",
-                            mintMark = doc.getString("mintMark") ?: "P",
-                            year = (doc.getLong("year") ?: 1921L).toInt(),
-                            kind = runCatching {
-                                SpecimenKind.valueOf(doc.getString("kind") ?: "COIN")
-                            }.getOrDefault(SpecimenKind.COIN),
-                            sheldonGrade = (doc.getLong("sheldonGrade") ?: 60L).toInt().coerceIn(1, 70),
-                            metalSymbol = doc.getString("metalSymbol") ?: "Ag",
-                            grossWeightGrams = doc.getDouble("grossWeightGrams") ?: 26.73,
-                            netPurity = doc.getDouble("netPurity") ?: 0.90,
-                            meltValueUsd = doc.getDouble("meltValueUsd") ?: 0.0,
-                            filterUsed = runCatching {
-                                OpticalFilterMode.valueOf(doc.getString("filterUsed") ?: "RAKING_CONTRAST")
-                            }.getOrDefault(OpticalFilterMode.RAKING_CONTRAST),
-                            zoomLevel = (doc.getDouble("zoomLevel") ?: 4.0).toFloat(),
-                            rakingAngleDeg = (doc.getLong("rakingAngleDeg") ?: 45L).toInt(),
-                            notes = doc.getString("notes") ?: "",
-                            varietyCode = doc.getString("varietyCode") ?: "",
-                            varietyVerified = doc.getBoolean("varietyVerified") ?: false,
-                            updatedAtEpochMs = remoteUpdated,
-                        )
+                        mergedById[id] = documentToSpecimenRecord(doc, id, remoteUpdated)
                     }
                 }
                 val merged = mergedById.values.sortedByDescending { it.updatedAtEpochMs }
@@ -223,4 +183,54 @@ class CloudSyncRepository(private val context: Context) {
                 }
             }
         }
+
+    private fun recordToFirestorePayload(record: SpecimenRecord): Map<String, Any> = mapOf(
+        "id" to record.id,
+        "title" to record.title,
+        "seriesId" to record.seriesId,
+        "mintMark" to record.mintMark,
+        "year" to record.year,
+        "kind" to record.kind.name,
+        "sheldonGrade" to record.sheldonGrade,
+        "metalSymbol" to record.metalSymbol,
+        "grossWeightGrams" to record.grossWeightGrams,
+        "netPurity" to record.netPurity,
+        "meltValueUsd" to record.meltValueUsd,
+        "filterUsed" to record.filterUsed.name,
+        "zoomLevel" to record.zoomLevel.toDouble(),
+        "rakingAngleDeg" to record.rakingAngleDeg,
+        "notes" to record.notes,
+        "varietyCode" to record.varietyCode,
+        "varietyVerified" to record.varietyVerified,
+        "updatedAtEpochMs" to record.updatedAtEpochMs,
+    )
+
+    private fun documentToSpecimenRecord(
+        doc: DocumentSnapshot,
+        id: String,
+        remoteUpdated: Long,
+    ): SpecimenRecord = SpecimenRecord(
+        id = id,
+        title = doc.getString("title") ?: "Synced Specimen",
+        seriesId = doc.getString("seriesId") ?: "morgan_dollar",
+        mintMark = doc.getString("mintMark") ?: "P",
+        year = (doc.getLong("year") ?: 1921L).toInt(),
+        kind = runCatching {
+            SpecimenKind.valueOf(doc.getString("kind") ?: "COIN")
+        }.getOrDefault(SpecimenKind.COIN),
+        sheldonGrade = (doc.getLong("sheldonGrade") ?: 60L).toInt().coerceIn(1, 70),
+        metalSymbol = doc.getString("metalSymbol") ?: "Ag",
+        grossWeightGrams = doc.getDouble("grossWeightGrams") ?: 26.73,
+        netPurity = doc.getDouble("netPurity") ?: 0.90,
+        meltValueUsd = doc.getDouble("meltValueUsd") ?: 0.0,
+        filterUsed = runCatching {
+            OpticalFilterMode.valueOf(doc.getString("filterUsed") ?: "RAKING_CONTRAST")
+        }.getOrDefault(OpticalFilterMode.RAKING_CONTRAST),
+        zoomLevel = (doc.getDouble("zoomLevel") ?: 4.0).toFloat(),
+        rakingAngleDeg = (doc.getLong("rakingAngleDeg") ?: 45L).toInt(),
+        notes = doc.getString("notes") ?: "",
+        varietyCode = doc.getString("varietyCode") ?: "",
+        varietyVerified = doc.getBoolean("varietyVerified") ?: false,
+        updatedAtEpochMs = remoteUpdated,
+    )
 }

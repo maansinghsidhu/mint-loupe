@@ -40,10 +40,22 @@ object NumismaticEngine {
             in 20..29 -> Triple("VF", "Very Fine", "Light wear only on highest hair/wing tips; crisp lettering.")
             in 30..39 -> Triple("VF+", "Choice Very Fine", "Complete design separation with minor flatness at apexes.")
             in 40..44 -> Triple("EF", "Extremely Fine", "Sharp detail throughout; traces of mint luster in protected recesses.")
-            in 45..49 -> Triple("EF+", "Choice Extremely Fine", "Up to half of original mint luster remains around stars and legends.")
+            in 45..49 -> Triple(
+                "EF+",
+                "Choice Extremely Fine",
+                "Up to half of original mint luster remains around stars and legends.",
+            )
             in 50..54 -> Triple("AU", "About Uncirculated", "Slight friction on highest focal points; 50%+ mint luster intact.")
-            in 55..57 -> Triple("AU+", "Choice About Uncirculated", "75%+ lustrous surfaces with trace cabinet rub on crown/cheek.")
-            in 58..59 -> Triple("AU", "Gem About Uncirculated", "Full cartwheel luster with near-microscopic high-point friction.")
+            in 55..57 -> Triple(
+                "AU+",
+                "Choice About Uncirculated",
+                "75%+ lustrous surfaces with trace cabinet rub on crown/cheek.",
+            )
+            in 58..59 -> Triple(
+                "AU",
+                "Gem About Uncirculated",
+                "Full cartwheel luster with near-microscopic high-point friction.",
+            )
             in 60..62 -> Triple("MS", "Mint State", "Uncirculated with zero wear; noticeable contact marks or bag chatter.")
             in 63..64 -> Triple("MS", "Choice Mint State", "Strong luster and eye appeal with scattered minor contact marks.")
             in 65..66 -> Triple("MS", "Gem Mint State", "Crisp strike, booming cartwheel luster, and clean primary focal zones.")
@@ -67,7 +79,11 @@ object NumismaticEngine {
             in 12..19 -> Triple("F", "Fine", "Noticeable circulation and soft paper; no major edge tears.")
             in 20..34 -> Triple("VF", "Very Fine", "Crispness remaining with 5–10 light folds and clean margins.")
             in 35..49 -> Triple("EF", "Extremely Fine", "Crisp original sizing with up to three light folds; sharp corners.")
-            in 50..59 -> Triple("AU", "About Uncirculated", "Near-new paper snap with a single light counting flick or center fold.")
+            in 50..59 -> Triple(
+                "AU",
+                "About Uncirculated",
+                "Near-new paper snap with a single light counting flick or center fold.",
+            )
             in 60..64 -> Triple("UNC", "Uncirculated", "Zero folds or creases; minor handling wave or slight centering shift.")
             in 65..69 -> Triple("Gem UNC", "Gem Uncirculated", "Original embossed intaglio ink, crisp paper snap, wide margins.")
             else -> Triple("Superb Gem", "Perfect Note", "Flawless 70/30+ centering, untouched corners, peak embossing.")
@@ -327,7 +343,8 @@ object NumismaticEngine {
         return AiVarietyInspection(
             mintMarkAssessment = "${series.mintMarkPlacement} $filterTip",
             wearPoints = series.highPointWearZones.joinToString(" | "),
-            counterfeitRisk = "Low (Offline Rubric): Confirm weight (${series.defaultPreset.defaultGrossGrams}g) and non-magnetic alloy.",
+            counterfeitRisk = "Low (Offline Rubric): Confirm weight (" +
+                "${series.defaultPreset.defaultGrossGrams}g) and non-magnetic alloy.",
             suggestedSheldonBand = "${gradeInfo.code} (${gradeInfo.categoryTitle})",
             varietyFlag = "No live AI cloud key active — verify ${series.name} die diagnostics against the Variety Bench.",
             confidencePercent = 72,
