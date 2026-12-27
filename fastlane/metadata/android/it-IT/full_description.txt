@@ -1,0 +1,13 @@
+MintLoupe è uno studio numismatico professionale con lente macro in camera oscura, valutatore di monete Sheldon 1–70 e banconote IBNS, e banco di calcolo del valore di fusione offline, sviluppato senza paywall aggressivi o obblighi di registrazione.
+
+BANCO NUMISMATICO OFFLINE GRATUITO
+• Lente Macro CameraX 8x e Reticolo a Luce Radente: Ispeziona segni di zecca, coni raddoppiati e graffi con contrasto a luce radente 0°–360°, inversione negativa e filtri di rilievo, più interruttore torcia.
+• Tile Impostazioni Rapide: Aggiungi "Lente Macro per Monete" alle impostazioni rapide di Android per avviare l'ispezione macro in meno di 1 secondo durante fiere e mercatini.
+• Scala Interattiva Sheldon 1–70 e IBNS: Scorri tra i gradi numismatici tattili (da P-1 a MS-70) con checklist di usura dei punti alti e guide al posizionamento dei segni di zecca.
+• Calcolatore Valore di Fusione: Valori intrinseci istantanei per dollari Morgan/Peace al 90% in argento, dime Mercury, mezzi dollari Kennedy al 40%, nichel War al 35%, aquile d'oro, Saint-Gaudens e centesimi in rame.
+• Registro Album Locale ed Esportazione CSV: Salva monete e banconote catalogate offline con backup sicuro in formato CSV e JSON.
+
+STUDIO MINTLOUPE PRO (FACOLTATIVO)
+• Ispettore Varietà Macro Gemini 2.5 Flash: Diagnostica strutturata per segni di zecca, interruzioni di lucentezza e indizi di contraffazione.
+• Fogli PDF per Dealer e Assicurazioni: Genera report d'inventario multi-pagina con gradi Sheldon e valori di fusione.
+• Sincronizzazione Cloud Google Sign-In Facoltativa: Sincronizza il tuo album tra dispositivi con backup protetto su Cloud Firestore.

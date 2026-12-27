@@ -1,0 +1,8 @@
+MintLoupe ist das ultimative optische Studio und numismatische Handwerkszeug für Münz- und Banknotensammler, konzipiert für den 100% Offline-Einsatz auf Messen und Bourse.
+
+HAUPTMERKMALE:
+- Makro-Dunkelkammerlupe: Einstellbare Schräglicht-LED-Beleuchtung und optische Filter (natürlich, Schräglicht, Invertierung, Relief) zur Prüfung von Prägestätten.
+- Sheldon- &amp; IBNS-Graduierungsstudio (1-70): Detaillierte Abnutzungsrubriken für Höhepunkte.
+- Edelmetall-Schmelzrechner: Intrinsische Werte und VAM-Checklisten.
+- Numismatisches Album-Ledger: Sicherer lokaler Tresor mit CSV-Export und Händler-PDF-Berichten.
+- Gemini Flash KI: Optionale KI-gestützte Varianten- und Prägestättenprüfung.

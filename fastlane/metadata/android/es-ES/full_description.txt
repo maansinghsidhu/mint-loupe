@@ -1,0 +1,8 @@
+MintLoupe es el estudio óptico y banco numismático definitivo para coleccionistas de monedas y billetes, diseñado para operar 100% sin conexión en campo y ferias numismáticas.
+
+CARACTERÍSTICAS PRINCIPALES:
+- Lupa Macro de Cuarto Oscuro: Iluminación LED rasante ajustable y filtros ópticos (natural, rasante, inversión y relieve) para examinar marcas de ceca y microrayaduras.
+- Estudio de Grados Sheldon y IBNS (1-70): Rúbricas detalladas de desgaste en puntos altos para monedas y billetes.
+- Calculadora de Metal y Fundición: Valores intrínsecos al contado en tiempo real y listas de control VAM.
+- Álbum y Registro Numismático: Bóveda local segura con exportación CSV e informes PDF para comerciantes.
+- Inteligencia Gemini Flash: Inspección opcional por IA de variedades y cecas.

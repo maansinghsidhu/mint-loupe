@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_loupe_label">Kaca Pembesar Koin Makro</string>
+    <string name="shortcut_loupe_short">Loupe</string>
+    <string name="shortcut_loupe_long">Buka Kaca Pembesar Koin Makro</string>
+    <string name="shortcut_grade_short">Sheldon</string>
+    <string name="shortcut_grade_long">Buka Tangga Grade Sheldon</string>
+    <string name="shortcut_bullion_short">Kalkulator Peleburan</string>
+    <string name="shortcut_bullion_long">Buka Kalkulator Peleburan Logam Mulia</string>
+
+    <string name="nav_loupe">Loupe</string>
+    <string name="nav_grade">Grade</string>
+    <string name="nav_bullion">Bullion</string>
+    <string name="nav_album">Album</string>
+
+    <string name="badge_free">Bench Gratis</string>
+    <string name="badge_pro_active">Studio Pro</string>
+    <string name="badge_pro_preview">Pratinjau Pro</string>
+    <string name="cd_open_settings">Buka Pengaturan &amp; Studio Pro</string>
+    <string name="cd_toggle_torch">Alihkan lampu sorot miring</string>
+    <string name="cd_capture_loupe">Ambil bingkai spesimen</string>
+
+    <string name="loupe_subtitle">Bangku Optik Makro Kamar Gelap</string>
+    <string name="loupe_camera_ready">Umpan makro langsung siap</string>
+    <string name="loupe_stage_fallback">Tahap Kalibrasi Optik (aktifkan kamera untuk makro langsung)</string>
+    <string name="loupe_enable_camera">Aktifkan Kamera</string>
+    <string name="loupe_zoom_label">Pembesaran %1$dx</string>
+    <string name="loupe_raking_angle_label">Sudut Miring %1$d derajad</string>
+    <string name="loupe_contrast_label">Penguatan Tepi %1$d</string>
+    <string name="loupe_filter_natural">Alami</string>
+    <string name="loupe_filter_raking">Pencahayaan Miring</string>
+    <string name="loupe_filter_invert">Balikkan</string>
+    <string name="loupe_filter_edge">Relief</string>
+    <string name="loupe_specimen_label">Spesimen Referensi</string>
+    <string name="loupe_ai_inspect_btn">Pemeriksaan Varietas AI &amp; Tanda Mint</string>
+    <string name="loupe_ai_running">Memeriksa tanda mint dan relief cetakan...</string>
+    <string name="loupe_save_frame_btn">Catat ke Album</string>
+    <string name="loupe_captured_msg">Cuplikan spesimen dicatat ke bangku inspeksi</string>
+    <string name="loupe_ai_pro_upsell">Buka Inspektur Tanda Mint Gemini 2.5 Flash dengan Pro</string>
+
+    <string name="ai_result_title">Diagnostik Varietas Makro Gemini</string>
+    <string name="ai_mint_mark_heading">Penilaian Tanda Mint</string>
+    <string name="ai_wear_points_heading">Kilau Titik Tinggi &amp; Keausan</string>
+    <string name="ai_counterfeit_heading">Diagnostik Pemalsuan</string>
+    <string name="ai_suggested_band_heading">Band Sheldon yang Disarankan</string>
+    <string name="ai_variety_flag_heading">Tanda Varietas Cetakan</string>
+    <string name="ai_source_live">Gemini 2.5 Flash Langsung</string>
+    <string name="ai_source_offline">Rubrik Diagnostik Offline</string>
+    <string name="ai_close">Tutup</string>
+
+    <string name="grade_title">Studio Grade Sheldon &amp; IBNS</string>
+    <string name="grade_mode_coin">Koin Sheldon 1–70</string>
+    <string name="grade_mode_banknote">Uang Kertas IBNS 1–70</string>
+    <string name="grade_active_label">Grade Dipilih</string>
+    <string name="grade_wear_rubric_title">Diagnostik Keausan Titik Tinggi</string>
+    <string name="grade_mint_mark_guide_title">Panduan Penempatan Tanda Mint</string>
+    <string name="grade_specimen_title_label">Judul Spesimen (cth. 1921-S Morgan)</string>
+    <string name="grade_mint_mark_label">Tanda Mint</string>
+    <string name="grade_year_label">Tahun</string>
+    <string name="grade_notes_label">Catatan Inspeksi</string>
+    <string name="grade_save_specimen_btn">Simpan Spesimen ke Album</string>
+    <string name="grade_saved_msg">Spesimen disimpan ke buku besar Album</string>
+
+    <string name="bullion_title">Bangku Peleburan Logam Mulia &amp; Varietas</string>
+    <string name="bullion_intrinsic_floor">Dasar Peleburan Intrinsik</string>
+    <string name="bullion_pure_metal_oz">Berat Logam Murni</string>
+    <string name="bullion_preset_coins">Preset Koin Cepat</string>
+    <string name="bullion_gross_weight_label">Berat Kotor (g)</string>
+    <string name="bullion_purity_label">Kemurnian (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">Harga Spot (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">Gunakan Berat pada Spesimen Baru</string>
+    <string name="bullion_variety_guide_title">Daftar Periksa Varietas Cetakan &amp; VAM</string>
+    <string name="bullion_variety_pro_hint">Pro melacak temuan varietas terverifikasi di portofolio Anda</string>
+    <string name="bullion_variety_verified">Terverifikasi dalam Koleksi</string>
+
+    <string name="album_title">Buku Besar Album Numismatik</string>
+    <string name="album_search_hint">Cari tahun, tanda mint, atau varietas</string>
+    <string name="album_filter_all">Semua</string>
+    <string name="album_filter_coins">Koin</string>
+    <string name="album_filter_banknotes">Uang Kertas</string>
+    <string name="album_filter_varieties">Varietas</string>
+    <string name="album_empty_title">Brankas Numismatik Anda Kosong</string>
+    <string name="album_empty_body">Periksa koin di bawah kaca pembesar makro atau kalibrasi grade pada tangga Sheldon untuk mencatat spesimen pertama Anda secara offline.</string>
+    <string name="album_empty_cta">Buka Studio Sheldon</string>
+    <string name="album_portfolio_title">Analitik Logam Portofolio</string>
+    <string name="album_total_specimens">Spesimen</string>
+    <string name="album_total_melt">Total Dasar Peleburan</string>
+    <string name="album_export_csv">Ekspor CSV</string>
+    <string name="album_export_json">Ekspor JSON</string>
+    <string name="album_import_json">Impor JSON</string>
+    <string name="album_export_pdf">Lembar PDF Dealer (Pro)</string>
+    <string name="album_export_success">Ekspor siap: %1$s</string>
+    <string name="album_import_success">Berhasil mengimpor %1$d spesimen</string>
+    <string name="album_import_error">Impor ditolak: cadangan tidak valid atau terlalu besar</string>
+    <string name="album_delete_title">Hapus Spesimen?</string>
+    <string name="album_delete_body">Hapus %1$s dari buku besar lokal Anda?</string>
+    <string name="album_delete_confirm">Hapus</string>
+    <string name="album_cancel">Batal</string>
+    <string name="album_sync_now">Sinkronkan ke Cloud</string>
+
+    <string name="settings_title">Studio MintLoupe &amp; Pro</string>
+    <string name="settings_pro_card_title">Studio Pro MintLoupe</string>
+    <string name="settings_pro_card_desc">Buka diagnostik varietas Gemini 2.5 Flash, cadangan cloud multi-perangkat, lembar PDF dealer, dan analitik portofolio.</string>
+    <string name="settings_plan_monthly">Bulanan — $3.99/bln</string>
+    <string name="settings_plan_yearly">Nilai Terbaik Tahunan — $24.99/thn</string>
+    <string name="settings_plan_lifetime">Buka Kunci Studio Seumur Hidup — $49.99</string>
+    <string name="settings_restore_purchases">Pulihkan Pembelian</string>
+    <string name="settings_billing_status">Status Toko: %1$s</string>
+    <string name="settings_debug_pro_preview">Uji / Debug Pratinjau Pro</string>
+    <string name="settings_debug_pro_desc">Pratinjau fitur Pro secara offline tanpa penagihan Play Store langsung</string>
+    <string name="settings_dynamic_color">Palet Dinamis Material You</string>
+    <string name="settings_dynamic_color_desc">Timpa kuningan &amp; patina Studio Kamar Gelap dengan warna wallpaper</string>
+    <string name="settings_cloud_title">Sinkronisasi Cloud Opsional (Autentikasi Tenant)</string>
+    <string name="settings_cloud_signed_out">Brankas offline lokal aktif. Masuk secara opsional untuk menyinkronkan antar perangkat.</string>
+    <string name="settings_cloud_signed_in">Masuk sebagai %1$s</string>
+    <string name="settings_cloud_signin_btn">Masuk dengan Google</string>
+    <string name="settings_cloud_signout_btn">Keluar</string>
+    <string name="settings_privacy_note" formatted="false">Kaca pembesar inti, rubrik Sheldon, perhitungan peleburan, dan ekspor CSV lokal selalu berfungsi 100% offline tanpa iklan.</string>
+    <string name="settings_close">Selesai</string>
+</resources>

@@ -1,0 +1,6 @@
+Versione iniziale di MintLoupe (1.0.0):
+- Studio Darkroom 8x macro con reticolo a luce radente 0-360° e filtri di contrasto ottico
+- Scala interattiva Sheldon 1-70 e IBNS con checklist di usura per punti alti
+- Calcolatore di fusione offline per argento, oro e rame e guida alle varietà VAM/FS
+- Registro esemplari Room locale con esportazione CSV/JSON e Tile Quick Settings
+- Pro Studio opzionale: ispettore varietà Gemini 2.5 Flash, fogli PDF per dealer e Cloud Sync

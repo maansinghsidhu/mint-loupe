@@ -1,0 +1,1 @@
+- Versión inicial con lupa macro, escala Sheldon de 1-70 y cálculo de fundición offline.

@@ -1,0 +1,6 @@
+Initial release of MintLoupe (1.0.0):
+- Darkroom Studio 8x macro loupe with 0-360° raking-light reticle and optical contrast filters
+- Interactive Sheldon 1-70 & IBNS banknote grade ladder with high-point wear checklists
+- Offline silver, gold, and copper bullion melt calculator and VAM/FS variety guide
+- Local Room specimen ledger with CSV/JSON export and Quick Settings Tile
+- Optional Pro Studio: Gemini 2.5 Flash variety inspector, Dealer PDF sheets, and Cloud Sync

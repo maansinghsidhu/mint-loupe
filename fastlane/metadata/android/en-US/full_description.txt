@@ -1,0 +1,13 @@
+MintLoupe is a dedicated Darkroom Studio numismatic loupe, Sheldon 1–70 coin & IBNS banknote grader, and offline bullion melt-value workbench—built without predatory paywalls or forced sign-up walls.
+
+FREE OFFLINE NUMISMATIC BENCH
+• 8x CameraX Macro Loupe & Raking-Light Reticle: Inspect mint marks, doubled dies, and hairlines with 0°–360° raking-light contrast, negative invert, and relief edge filters plus torch toggle.
+• Quick Settings Tile: Add "Macro Coin Loupe" to Android Quick Settings to launch straight into macro inspection in under 1 second at coin shows and flea markets.
+• Interactive Sheldon 1–70 & Banknote IBNS Ladder: Slide across tactile numismatic grade detents (P-1 to MS-70) with high-point wear checklists and mint-mark placement guides.
+• Bullion Melt Floor Calculator: Instant intrinsic melt values for 90% silver Morgan/Peace dollars, Mercury dimes, 40% Kennedy halves, 35% War Nickels, Gold Eagles, Saint-Gaudens, and copper cents.
+• Local Album Ledger & CSV Export: Save graded coins and notes offline with formula-safe CSV and JSON backup export.
+
+MINTLOUPE PRO STUDIO (OPTIONAL)
+• Gemini 2.5 Flash Macro Variety Inspector: Structured diagnostics for mint-mark placement, luster breaks, and counterfeit cues.
+• Dealer & Estate-Insurance PDF Catalog Sheets: Generate multi-page PDF inventory reports with Sheldon grades and bullion floors.
+• Optional Google Sign-In Cloud Sync: Sync your coin album across devices with tenant-isolated Cloud Firestore backup.

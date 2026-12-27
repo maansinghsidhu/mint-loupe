@@ -1,0 +1,46 @@
+build:
+  maxIssues: 0
+
+style:
+  MagicNumber:
+    active: false
+  MaxLineLength:
+    active: true
+    maxLineLength: 130
+  WildcardImport:
+    active: false
+  ReturnCount:
+    active: false
+  ThrowsCount:
+    active: false
+
+complexity:
+  LongMethod:
+    active: true
+    threshold: 160
+    ignoreAnnotated:
+      - Composable
+  LongParameterList:
+    active: true
+    functionThreshold: 14
+    constructorThreshold: 10
+  TooManyFunctions:
+    active: true
+    thresholdInFiles: 45
+    thresholdInClasses: 45
+    thresholdInObjects: 30
+  CyclomaticComplexMethod:
+    active: true
+    threshold: 25
+    ignoreAnnotated:
+      - Composable
+
+naming:
+  FunctionNaming:
+    active: true
+    ignoreAnnotated:
+      - Composable
+
+exceptions:
+  TooGenericExceptionCaught:
+    active: false

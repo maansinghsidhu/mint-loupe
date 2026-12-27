@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_loupe_label">मैक्रो सिक्का आवर्धक</string>
+    <string name="shortcut_loupe_short">आवर्धक</string>
+    <string name="shortcut_loupe_long">मैक्रो सिक्का आवर्धक खोलें</string>
+    <string name="shortcut_grade_short">शेलडन</string>
+    <string name="shortcut_grade_long">शेलडन ग्रेड सीढ़ी खोलें</string>
+    <string name="shortcut_bullion_short">पिघलाव कैलकुलेटर</string>
+    <string name="shortcut_bullion_long">बुलियन पिघलाव कैलकुलेटर खोलें</string>
+
+    <string name="nav_loupe">आवर्धक</string>
+    <string name="nav_grade">ग्रेड</string>
+    <string name="nav_bullion">बुलियन</string>
+    <string name="nav_album">एल्बम</string>
+
+    <string name="badge_free">फ्री बेंच</string>
+    <string name="badge_pro_active">प्रो स्टूडियो</string>
+    <string name="badge_pro_preview">प्रो पूर्वावलोकन</string>
+    <string name="cd_open_settings">सेटिंग्स और प्रो स्टूडियो खोलें</string>
+    <string name="cd_toggle_torch">तिरछी टॉर्च लाइट टॉगल करें</string>
+    <string name="cd_capture_loupe">नमूना फ़्रेम कैप्चर करें</string>
+
+    <string name="loupe_subtitle">डार्करूम मैक्रो ऑप्टिकल बेंच</string>
+    <string name="loupe_camera_ready">लाइव मैक्रो फ़ीड तैयार</string>
+    <string name="loupe_stage_fallback">ऑप्टिकल कैलिब्रेशन स्टेज (लाइव मैक्रो के लिए कैमरा सक्षम करें)</string>
+    <string name="loupe_enable_camera">कैमरा सक्षम करें</string>
+    <string name="loupe_zoom_label">आवर्धन %1$dx</string>
+    <string name="loupe_raking_angle_label">तिरछा कोण %1$d डिग्री</string>
+    <string name="loupe_contrast_label">किनारा लाभ %1$d</string>
+    <string name="loupe_filter_natural">प्राकृतिक</string>
+    <string name="loupe_filter_raking">तिरछा प्रकाश</string>
+    <string name="loupe_filter_invert">उल्टा</string>
+    <string name="loupe_filter_edge">रिलीफ</string>
+    <string name="loupe_specimen_label">संदर्भ नमूना</string>
+    <string name="loupe_ai_inspect_btn">AI वैरायटी एवं मिंट-मार्क जाँच</string>
+    <string name="loupe_ai_running">मिंट मार्क और डाई रिलीफ की जाँच हो रही है...</string>
+    <string name="loupe_save_frame_btn">एल्बम में लॉग करें</string>
+    <string name="loupe_captured_msg">नमूना स्नैपशॉट निरीक्षण बेंच में दर्ज किया गया</string>
+    <string name="loupe_ai_pro_upsell">प्रो के साथ जेमिनी 2.5 फ्लैश मिंट-मार्क इंस्पेक्टर अनलॉक करें</string>
+
+    <string name="ai_result_title">जेमिनी मैक्रो वैरायटी डायग्नोस्टिक</string>
+    <string name="ai_mint_mark_heading">मिंट मार्क मूल्यांकन</string>
+    <string name="ai_wear_points_heading">हाई-पॉइंट चमक और घिसाव</string>
+    <string name="ai_counterfeit_heading">नकली सिक्का निदान</string>
+    <string name="ai_suggested_band_heading">सुझाया गया शेलडन बैंड</string>
+    <string name="ai_variety_flag_heading">डाई वैरायटी फ्लैग</string>
+    <string name="ai_source_live">लाइव जेमिनी 2.5 फ्लैश</string>
+    <string name="ai_source_offline">ऑफ़लाइन डायग्नोस्टिक रूब्रिक</string>
+    <string name="ai_close">बंद करें</string>
+
+    <string name="grade_title">शेलडन एवं IBNS ग्रेड स्टूडियो</string>
+    <string name="grade_mode_coin">सिक्का शेलडन 1–70</string>
+    <string name="grade_mode_banknote">बैंकनोट IBNS 1–70</string>
+    <string name="grade_active_label">चयनित ग्रेड</string>
+    <string name="grade_wear_rubric_title">हाई-पॉइंट घिसाव निदान</string>
+    <string name="grade_mint_mark_guide_title">मिंट मार्क स्थिति मार्गदर्शिका</string>
+    <string name="grade_specimen_title_label">नमूना शीर्षक (उदा. 1921-S मॉर्गन)</string>
+    <string name="grade_mint_mark_label">मिंट मार्क</string>
+    <string name="grade_year_label">वर्ष</string>
+    <string name="grade_notes_label">निरीक्षण नोट्स</string>
+    <string name="grade_save_specimen_btn">नमूना एल्बम में सहेजें</string>
+    <string name="grade_saved_msg">नमूना एल्बम लेजर में सहेजा गया</string>
+
+    <string name="bullion_title">बुलियन पिघलाव एवं वैरायटी बेंच</string>
+    <string name="bullion_intrinsic_floor">आंतरिक पिघलाव न्यूनतम मूल्य</string>
+    <string name="bullion_pure_metal_oz">शुद्ध धातु वजन</string>
+    <string name="bullion_preset_coins">त्वरित सिक्का प्रीसेट</string>
+    <string name="bullion_gross_weight_label">कुल वजन (ग्राम)</string>
+    <string name="bullion_purity_label">शुद्धता (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">स्पॉट मूल्य (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">नए नमूने में वजन का उपयोग करें</string>
+    <string name="bullion_variety_guide_title">डाई वैरायटी और VAM चेकलिस्ट</string>
+    <string name="bullion_variety_pro_hint">प्रो आपके पोर्टफोलियो में सत्यापित वैरायटी हिट ट्रैक करता है</string>
+    <string name="bullion_variety_verified">संग्रह में सत्यापित</string>
+
+    <string name="album_title">निसमैटिक एल्बम लेजर</string>
+    <string name="album_search_hint">वर्ष, मिंट मार्क या वैरायटी खोजें</string>
+    <string name="album_filter_all">सभी</string>
+    <string name="album_filter_coins">सिक्के</string>
+    <string name="album_filter_banknotes">नोट्स</string>
+    <string name="album_filter_varieties">वैरायटी</string>
+    <string name="album_empty_title">आपका निसमैटिक वॉल्ट खाली है</string>
+    <string name="album_empty_body">अपना पहला नमूना ऑफ़लाइन दर्ज करने के लिए मैक्रो आवर्धक के नीचे सिक्का देखें या शेलडन सीढ़ी पर ग्रेड कैलिब्रेट करें।</string>
+    <string name="album_empty_cta">शेलडन स्टूडियो खोलें</string>
+    <string name="album_portfolio_title">पोर्टफोलियो मेटल एनालिटिक्स</string>
+    <string name="album_total_specimens">नमूने</string>
+    <string name="album_total_melt">कुल पिघलाव न्यूनतम</string>
+    <string name="album_export_csv">CSV निर्यात करें</string>
+    <string name="album_export_json">JSON निर्यात करें</string>
+    <string name="album_import_json">JSON आयात करें</string>
+    <string name="album_export_pdf">डीलर PDF शीट (प्रो)</string>
+    <string name="album_export_success">निर्यात तैयार: %1$s</string>
+    <string name="album_import_success">%1$d नमूने सुरक्षित रूप से आयात किए गए</string>
+    <string name="album_import_error">आयात अस्वीकृत: अमान्य या अत्यधिक बड़ा बैकअप</string>
+    <string name="album_delete_title">नमूना हटाएं?</string>
+    <string name="album_delete_body">क्या %1$s को आपके स्थानीय लेजर से हटाया जाए?</string>
+    <string name="album_delete_confirm">हटाएं</string>
+    <string name="album_cancel">रद्द करें</string>
+    <string name="album_sync_now">क्लाउड पर सिंक करें</string>
+
+    <string name="settings_title">MintLoupe स्टूडियो और प्रो</string>
+    <string name="settings_pro_card_title">MintLoupe प्रो स्टूडियो</string>
+    <string name="settings_pro_card_desc">जेमिनी 2.5 फ्लैश वैरायटी डायग्नोस्टिक्स, मल्टी-डिफ़ाइस क्लाउड बैकअप, डीलर PDF शीट और पोर्टफोलियो एनालिटिक्स अनलॉक करें।</string>
+    <string name="settings_plan_monthly">मासिक — $3.99/माह</string>
+    <string name="settings_plan_yearly">वार्षिक सर्वोत्तम मूल्य — $24.99/वर्ष</string>
+    <string name="settings_plan_lifetime">लाइफटाइम स्टूडियो अनलॉक — $49.99</string>
+    <string name="settings_restore_purchases">खरीदारी पुनर्स्थापित करें</string>
+    <string name="settings_billing_status">स्टोर स्थिति: %1$s</string>
+    <string name="settings_debug_pro_preview">डिबग / टेस्ट प्रो पूर्वावलोकन</string>
+    <string name="settings_debug_pro_desc">लाइव प्ले स्टोर बिलिंग के बिना ऑफ़लाइन प्रो सुविधाओं का पूर्वावलोकन करें</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक पैलेट</string>
+    <string name="settings_dynamic_color_desc">वॉलपेपर रंगों के साथ डार्करूम स्टूडियो पीतल और वर्डिस को ओवरराइड करें</string>
+    <string name="settings_cloud_title">वैकल्पिक क्लाउड सिंक (टेंट ऑथ)</string>
+    <string name="settings_cloud_signed_out">स्थानीय ऑफ़लाइन वॉल्ट सक्रिय। उपकरणों के बीच सिंक करने के लिए वैकल्पिक रूप से साइन इन करें।</string>
+    <string name="settings_cloud_signed_in">%1$s के रूप में साइन इन हैं</string>
+    <string name="settings_cloud_signin_btn">Google के साथ साइन इन करें</string>
+    <string name="settings_cloud_signout_btn">साइन आउट करें</string>
+    <string name="settings_privacy_note" formatted="false">कोर आवर्धक, शेलडन रूब्रिक, पिघलाव गणित, और स्थानीय CSV निर्यात शून्य विज्ञापनों के साथ हमेशा 100% ऑफ़लाइन काम करते हैं।</string>
+    <string name="settings_close">समाप्त</string>
+</resources>

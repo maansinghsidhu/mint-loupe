@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_loupe_label">عدسة المكبرة للعملات ماكرو</string>
+    <string name="shortcut_loupe_short">عدسة مكبرة</string>
+    <string name="shortcut_loupe_long">فتح عدسة العملات ماكرو</string>
+    <string name="shortcut_grade_short">شيلدون</string>
+    <string name="shortcut_grade_long">فتح سلم تقييم شيلدون</string>
+    <string name="shortcut_bullion_short">حاسبة الصهر</string>
+    <string name="shortcut_bullion_long">فتح حاسبة صهر المعادن الثمينة</string>
+
+    <string name="nav_loupe">عدسة</string>
+    <string name="nav_grade">التقييم</string>
+    <string name="nav_bullion">المعادن</string>
+    <string name="nav_album">الألبوم</string>
+
+    <string name="badge_free">منصة مجانية</string>
+    <string name="badge_pro_active">استوديو الاحترافي</string>
+    <string name="badge_pro_preview">معاينة الاحترافي</string>
+    <string name="cd_open_settings">فتح الإعدادات واستوديو الاحترافي</string>
+    <string name="cd_toggle_torch">تبديل إضاءة الفلاش المائلة</string>
+    <string name="cd_capture_loupe">التقاط إطار العينة</string>
+
+    <string name="loupe_subtitle">منصة البصريات ماكرو للغرفة المظلمة</string>
+    <string name="loupe_camera_ready">بث الماكرو المباشر جاهز</string>
+    <string name="loupe_stage_fallback">مرحلة المعايرة البصرية (قم بتفعيل الكاميرا للماكرو المباشر)</string>
+    <string name="loupe_enable_camera">تفعيل الكاميرا</string>
+    <string name="loupe_zoom_label">التكبير %1$dx</string>
+    <string name="loupe_raking_angle_label">زاوية الإضاءة المائلة %1$d درجة</string>
+    <string name="loupe_contrast_label">تعزيز الحواف %1$d</string>
+    <string name="loupe_filter_natural">طبيعي</string>
+    <string name="loupe_filter_raking">إضاءة مائلة</string>
+    <string name="loupe_filter_invert">عكس الألوان</string>
+    <string name="loupe_filter_edge">نقش بارز</string>
+    <string name="loupe_specimen_label">العينة المرجعية</string>
+    <string name="loupe_ai_inspect_btn">فحص الذكاء الاصطناعي للنوع وعلامة دار سك العملة</string>
+    <string name="loupe_ai_running">جاري فحص علامة دار السك وتضاريس القالب...</string>
+    <string name="loupe_save_frame_btn">تسجيل في الألبوم</string>
+    <string name="loupe_captured_msg">تم تسجيل لقطة العينة في منصة الفحص</string>
+    <string name="loupe_ai_pro_upsell">افتح فحص علامة دار السك جيميني 2.5 فلاش مع النسخة الاحترافية</string>
+
+    <string name="ai_result_title">تشخيص أنواع الماكرو بواسطة جيميني</string>
+    <string name="ai_mint_mark_heading">تقييم علامة دار السك</string>
+    <string name="ai_wear_points_heading">بريق النقاط العالية والتآكل</string>
+    <string name="ai_counterfeit_heading">تشخيص العملات المزيفة</string>
+    <string name="ai_suggested_band_heading">نطاق شيلدون المقترح</string>
+    <string name="ai_variety_flag_heading">علامة تنوع القالب</string>
+    <string name="ai_source_live">جيميني 2.5 فلاش المباشر</string>
+    <string name="ai_source_offline">معيار التشخيص دون اتصال</string>
+    <string name="ai_close">إغلاق</string>
+
+    <string name="grade_title">استوديو تقييم شيلدون و IBNS</string>
+    <string name="grade_mode_coin">العملات المعدنية شيلدون 1–70</string>
+    <string name="grade_mode_banknote">العملات الورقية IBNS 1–70</string>
+    <string name="grade_active_label">التقييم المحدد</string>
+    <string name="grade_wear_rubric_title">تشخيص تآكل النقاط العالية</string>
+    <string name="grade_mint_mark_guide_title">دليل أماكن علامات دار السك</string>
+    <string name="grade_specimen_title_label">عنوان العينة (مثل 1921-S مورغان)</string>
+    <string name="grade_mint_mark_label">علامة دار السك</string>
+    <string name="grade_year_label">السنة</string>
+    <string name="grade_notes_label">ملاحظات الفحص</string>
+    <string name="grade_save_specimen_btn">حفظ العينة في الألبوم</string>
+    <string name="grade_saved_msg">تم حفظ العينة في سجل الألبوم</string>
+
+    <string name="bullion_title">منصة صهر المعادن والأنواع</string>
+    <string name="bullion_intrinsic_floor">الحد الأدنى لقيمة الصهر الذاتية</string>
+    <string name="bullion_pure_metal_oz">وزن المعدن النقي</string>
+    <string name="bullion_preset_coins">إعدادات سريعة للعملات</string>
+    <string name="bullion_gross_weight_label">الوزن الإجمالي (جم)</string>
+    <string name="bullion_purity_label">النقاوة (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">السعر الفوري (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">استخدام الوزن في العينة الجديدة</string>
+    <string name="bullion_variety_guide_title">قائمة فحص تنوع القوالب و VAM</string>
+    <string name="bullion_variety_pro_hint">يتتبع الإصدار الاحترافي اكتشافات الأنواع المؤكدة عبر محفظتك</string>
+    <string name="bullion_variety_verified">تم التحقق منها في المجموعة</string>
+
+    <string name="album_title">سجل ألبوم علم العملات</string>
+    <string name="album_search_hint">البحث عن السنة، علامة السك، أو النوع</string>
+    <string name="album_filter_all">الكل</string>
+    <string name="album_filter_coins">العملات المعدنية</string>
+    <string name="album_filter_banknotes">الورقية</string>
+    <string name="album_filter_varieties">الأنواع</string>
+    <string name="album_empty_title">خزنة العملات الخاصة بك فارغة</string>
+    <string name="album_empty_body">فحص عملة تحت عدسة الماكرو أو معايرة التقييم على سلم شيلدون لتسجيل عينتك الأولى دون اتصال بالإنترنت.</string>
+    <string name="album_empty_cta">فتح استوديو شيلدون</string>
+    <string name="album_portfolio_title">تحليلات معادن المحفظة</string>
+    <string name="album_total_specimens">العينات</string>
+    <string name="album_total_melt">إجمالي الحد الأدنى للصهر</string>
+    <string name="album_export_csv">تصدير CSV</string>
+    <string name="album_export_json">تصدير JSON</string>
+    <string name="album_import_json">استيراد JSON</string>
+    <string name="album_export_pdf">ورقة PDF للتجار (احترافي)</string>
+    <string name="album_export_success">التصدير جاهز: %1$s</string>
+    <string name="album_import_success">تم استيراد %1$d عينة بنجاح</string>
+    <string name="album_import_error">تم رفض الاستيراد: نسخة احتياطية غير صالحة أو كبيرة جداً</string>
+    <string name="album_delete_title">حذف العينة؟</string>
+    <string name="album_delete_body">إزالة %1$s من السجل المحلي الخاص بك؟</string>
+    <string name="album_delete_confirm">حذف</string>
+    <string name="album_cancel">إلغاء</string>
+    <string name="album_sync_now">مزامنة إلى السحابة</string>
+
+    <string name="settings_title">استوديو MintLoupe والاحترافي</string>
+    <string name="settings_pro_card_title">استوديو MintLoupe الاحترافي</string>
+    <string name="settings_pro_card_desc">فتح تشخيصات أنواع جيميني 2.5 فلاش، النسخ الاحتياطي السحابي متعدد الأجهزة، ورقات PDF للتجار، وتحليلات المحفظة.</string>
+    <string name="settings_plan_monthly">شهري — $3.99/شهر</string>
+    <string name="settings_plan_yearly">سنوي أفضل قيمة — $24.99/سنة</string>
+    <string name="settings_plan_lifetime">فتح الاستوديو مدى الحياة — $49.99</string>
+    <string name="settings_restore_purchases">استعادة المشتريات</string>
+    <string name="settings_billing_status">حالة المتجر: %1$s</string>
+    <string name="settings_debug_pro_preview">تصحيح / اختبار معاينة الاحترافي</string>
+    <string name="settings_debug_pro_desc">معاينة ميزات الاحترافي دون اتصال بدون فواتير متجر جوجل بلاي المباشرة</string>
+    <string name="settings_dynamic_color">لوحة ألوان Material You الديناميكية</string>
+    <string name="settings_dynamic_color_desc">استبدال ألوان النحاس والزنجار الخاصة بالغرفة المظلمة بألوان خلفية الشاشة</string>
+    <string name="settings_cloud_title">مزامنة سحابية اختيارية (مصادقة المستأجر)</string>
+    <string name="settings_cloud_signed_out">الخزنة المحلية دون اتصال نشطة. سجل الدخول اختيارياً للمزامنة عبر الأجهزة.</string>
+    <string name="settings_cloud_signed_in">مسجل الدخول باسم %1$s</string>
+    <string name="settings_cloud_signin_btn">تسجيل الدخول بواسطة جوجل</string>
+    <string name="settings_cloud_signout_btn">تسجيل الخروج</string>
+    <string name="settings_privacy_note" formatted="false">تعمل العدسة الأساسية، ومعيار شيلدون، وحسابات الصهر، وتصدير CSV المحلي دائماً بنسبة 100% دون اتصال بالإنترنت بدون إعلانات.</string>
+    <string name="settings_close">تم</string>
+</resources>

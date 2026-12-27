@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MintLoupe</string>
+    <string name="tile_loupe_label">マクロコインールーペ</string>
+    <string name="shortcut_loupe_short">ルーペ</string>
+    <string name="shortcut_loupe_long">マクロコインールーペを開く</string>
+    <string name="shortcut_grade_short">シェルドン</string>
+    <string name="shortcut_grade_long">シェルドン評価基準を開く</string>
+    <string name="shortcut_bullion_short">地金計算</string>
+    <string name="shortcut_bullion_long">地金溶解価値計算機を開く</string>
+
+    <string name="nav_loupe">ルーペ</string>
+    <string name="nav_grade">グレード</string>
+    <string name="nav_bullion">地金</string>
+    <string name="nav_album">アルバム</string>
+
+    <string name="badge_free">フリーベンチ</string>
+    <string name="badge_pro_active">プロスタジオ</string>
+    <string name="badge_pro_preview">プロプレビュー</string>
+    <string name="cd_open_settings">設定とプロスタジオを開く</string>
+    <string name="cd_toggle_torch">斜光トーチライトの切り替え</string>
+    <string name="cd_capture_loupe">標本フレームを撮影</string>
+
+    <string name="loupe_subtitle">暗室マクロ光学的ベンチ</string>
+    <string name="loupe_camera_ready">ライブマクロフィード準備完了</string>
+    <string name="loupe_stage_fallback">光学キャリブレーションステージ (ライブマクロ用のカメラを有効にしてください)</string>
+    <string name="loupe_enable_camera">カメラを有効化</string>
+    <string name="loupe_zoom_label">倍率 %1$dx</string>
+    <string name="loupe_raking_angle_label">斜光方位角 %1$d度</string>
+    <string name="loupe_contrast_label">エッジゲイン %1$d</string>
+    <string name="loupe_filter_natural">自然</string>
+    <string name="loupe_filter_raking">斜光</string>
+    <string name="loupe_filter_invert">反転</string>
+    <string name="loupe_filter_edge">レリーフ</string>
+    <string name="loupe_specimen_label">参照標本</string>
+    <string name="loupe_ai_inspect_btn">AI品種・ミントマーク確認</string>
+    <string name="loupe_ai_running">ミントマークとダイレリーフを検査中...</string>
+    <string name="loupe_save_frame_btn">アルバムに記録</string>
+    <string name="loupe_captured_msg">標本のスナップショット検査ベンチに記録されました</string>
+    <string name="loupe_ai_pro_upsell">ProでGemini 2.5 Flashミントマークインスペクターを解除</string>
+
+    <string name="ai_result_title">Geminiマクロ品種診断</string>
+    <string name="ai_mint_mark_heading">ミントマーク評価</string>
+    <string name="ai_wear_points_heading">ハイポイント光沢＆摩耗</string>
+    <string name="ai_counterfeit_heading">偽造防止診断</string>
+    <string name="ai_suggested_band_heading">推奨シェルドンバンド</string>
+    <string name="ai_variety_flag_heading">ダイバラエティフラグ</string>
+    <string name="ai_source_live">ライブGemini 2.5 Flash</string>
+    <string name="ai_source_offline">オフライン診断基準</string>
+    <string name="ai_close">閉じる</string>
+
+    <string name="grade_title">シェルドン＆IBNSグレードスタジオ</string>
+    <string name="grade_mode_coin">コイン シェルドン 1–70</string>
+    <string name="grade_mode_banknote">紙幣 IBNS 1–70</string>
+    <string name="grade_active_label">選択されたグレード</string>
+    <string name="grade_wear_rubric_title">ハイポイント摩耗診断</string>
+    <string name="grade_mint_mark_guide_title">ミントマーク配置ガイド</string>
+    <string name="grade_specimen_title_label">標本タイトル (例: 1921-S モルガン)</string>
+    <string name="grade_mint_mark_label">ミントマーク</string>
+    <string name="grade_year_label">年号</string>
+    <string name="grade_notes_label">検査メモ</string>
+    <string name="grade_save_specimen_btn">標本をアルバムに保存</string>
+    <string name="grade_saved_msg">標本がアルバム台帳に保存されました</string>
+
+    <string name="bullion_title">地金溶解・バラエティベンチ</string>
+    <string name="bullion_intrinsic_floor">本質的溶解フロア</string>
+    <string name="bullion_pure_metal_oz">純金属重量</string>
+    <string name="bullion_preset_coins">クイックコインプリセット</string>
+    <string name="bullion_gross_weight_label">総重量 (g)</string>
+    <string name="bullion_purity_label">品位 (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">スポット価格 (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">新しい標本で重量を使用</string>
+    <string name="bullion_variety_guide_title">ダイバラエティ＆VAMチェックリスト</string>
+    <string name="bullion_variety_pro_hint">Pro版ではポートフォリオ全体で検証済みバラエティを追跡します</string>
+    <string name="bullion_variety_verified">コレクションで検証済み</string>
+
+    <string name="album_title">貨幣学アルバム台帳</string>
+    <string name="album_search_hint">年、ミントマーク、バラエティを検索</string>
+    <string name="album_filter_all">すべて</string>
+    <string name="album_filter_coins">コイン</string>
+    <string name="album_filter_banknotes">紙幣</string>
+    <string name="album_filter_varieties">バラエティ</string>
+    <string name="album_empty_title">ヌミスマティック・ボルトは空です</string>
+    <string name="album_empty_body">マクロルーペの下でコインを検査するか、シェルドン階段でグレードを調整して、最初のオフライン標本を記録してください。</string>
+    <string name="album_empty_cta">シェルドンスタジオを開く</string>
+    <string name="album_portfolio_title">ポートフォリオ貴金属分析</string>
+    <string name="album_total_specimens">標本数</string>
+    <string name="album_total_melt">総溶解フロア</string>
+    <string name="album_export_csv">CSVエクスポート</string>
+    <string name="album_export_json">JSONエクスポート</string>
+    <string name="album_import_json">JSONインポート</string>
+    <string name="album_export_pdf">ディーラーPDFシート (Pro)</string>
+    <string name="album_export_success">エクスポート準備完了: %1$s</string>
+    <string name="album_import_success">%1$d件の標本を安全にインポートしました</string>
+    <string name="album_import_error">インポート拒否: 無効または大きすぎるバックアップ</string>
+    <string name="album_delete_title">標本を削除しますか？</string>
+    <string name="album_delete_body">%1$s をローカル台帳から削除しますか？</string>
+    <string name="album_delete_confirm">削除</string>
+    <string name="album_cancel">キャンセル</string>
+    <string name="album_sync_now">クラウドに同期</string>
+
+    <string name="settings_title">MintLoupe Studio &amp; Pro</string>
+    <string name="settings_pro_card_title">MintLoupe Pro Studio</string>
+    <string name="settings_pro_card_desc">Gemini 2.5 Flashバラエティ診断、マルチデバイスクラウドバックアップ、ディーラーPDFシート、ポートフォリオ分析を解除します。</string>
+    <string name="settings_plan_monthly">月額 — $3.99/月</string>
+    <string name="settings_plan_yearly">年間最得プラン — $24.99/年</string>
+    <string name="settings_plan_lifetime">ライフタイムスタジオ解除 — $49.99</string>
+    <string name="settings_restore_purchases">購入の復元</string>
+    <string name="settings_billing_status">ストアステータス: %1$s</string>
+    <string name="settings_debug_pro_preview">デバッグ / Proプレビューのテスト</string>
+    <string name="settings_debug_pro_desc">ライブPlayストア課金なしでオフラインでPro機能をプレビュー</string>
+    <string name="settings_dynamic_color">マテリアルユー動的パレット</string>
+    <string name="settings_dynamic_color_desc">ダークルームスタジオの真鍮と緑青を壁紙の色で上書き</string>
+    <string name="settings_cloud_title">オプションのクラウド同期 (テナント認証)</string>
+    <string name="settings_cloud_signed_out">ローカルオフラインボルトがアクティブです。デバイス間で同期するにはオプションでサインインしてください。</string>
+    <string name="settings_cloud_signed_in">%1$s としてサインイン中</string>
+    <string name="settings_cloud_signin_btn">Googleでサインイン</string>
+    <string name="settings_cloud_signout_btn">サインアウト</string>
+    <string name="settings_privacy_note" formatted="false">コアのルーペ、シェルドン基準、溶解計算、ローカルCSVエクスポートは広告なしで100%オフラインで動作します。</string>
+    <string name="settings_close">完了</string>
+</resources>

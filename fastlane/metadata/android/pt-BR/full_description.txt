@@ -1,0 +1,8 @@
+MintLoupe é o estúdio óptico e banco numismático definitivo para colecionadores de moedas e cédulas, projetado para operar 100% offline em feiras e convenções.
+
+DESTAQUES:
+- Lupa Macro de Câmara Escura: Iluminação LED lateral ajustável e filtros ópticos (natural, rasante, inversão e relevo) para examinar marcas de cunhagem.
+- Studio de Graduação Sheldon e IBNS (1-70): Rubricas detalhadas de desgaste em pontos altos para moedas e cédulas.
+- Calculadora de Metal e Fusão: Valores intrínsecos e listas de verificação VAM.
+- Álbum e Registro Numismático: Cofre local seguro com exportação CSV e relatórios PDF para negociantes.
+- Inteligência Gemini Flash: Inspeção opcional por IA de variedades e cunhagem.

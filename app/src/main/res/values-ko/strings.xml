@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MintLoupe</string>
+    <string name="tile_loupe_label">매크로 동전 루페</string>
+    <string name="shortcut_loupe_short">루페</string>
+    <string name="shortcut_loupe_long">매크로 동전 루페 열기</string>
+    <string name="shortcut_grade_short">쉘돈</string>
+    <string name="shortcut_grade_long">쉘돈 등급표 열기</string>
+    <string name="shortcut_bullion_short">녹임 계산</string>
+    <string name="shortcut_bullion_long">귀금속 녹임 가치 계산기 열기</string>
+
+    <string name="nav_loupe">루페</string>
+    <string name="nav_grade">등급</string>
+    <string name="nav_bullion">귀금속</string>
+    <string name="nav_album">앨범</string>
+
+    <string name="badge_free">무료 벤치</string>
+    <string name="badge_pro_active">프로 스튜디오</string>
+    <string name="badge_pro_preview">프로 미리보기</string>
+    <string name="cd_open_settings">설정 및 프로 스튜디오 열기</string>
+    <string name="cd_toggle_torch">사선 조명 토치 전환</string>
+    <string name="cd_capture_loupe">표본 프레임 캡처</string>
+
+    <string name="loupe_subtitle">암실 매크로 광학 벤치</string>
+    <string name="loupe_camera_ready">라이브 매크로 피드 준비 완료</string>
+    <string name="loupe_stage_fallback">광학 캘리브레이션 스테이지 (라이브 매크로를 위해 카메라를 활성화하세요)</string>
+    <string name="loupe_enable_camera">카메라 활성화</string>
+    <string name="loupe_zoom_label">배율 %1$dx</string>
+    <string name="loupe_raking_angle_label">사선 방위각 %1$d도</string>
+    <string name="loupe_contrast_label">가지 이득 %1$d</string>
+    <string name="loupe_filter_natural">자연색</string>
+    <string name="loupe_filter_raking">사선 조명</string>
+    <string name="loupe_filter_invert">반전</string>
+    <string name="loupe_filter_edge">부조</string>
+    <string name="loupe_specimen_label">참조 표본</string>
+    <string name="loupe_ai_inspect_btn">AI 품종 및 민트마크 확인</string>
+    <string name="loupe_ai_running">민트마크 및 다이 릴리프 검사 중...</string>
+    <string name="loupe_save_frame_btn">앨범에 기록</string>
+    <string name="loupe_captured_msg">표본 스냅샷 검사 벤치에 기록됨</string>
+    <string name="loupe_ai_pro_upsell">Pro로 Gemini 2.5 Flash 민트마크 검사기 잠금 해제</string>
+
+    <string name="ai_result_title">Gemini 매크로 품종 진단</string>
+    <string name="ai_mint_mark_heading">민트마크 평가</string>
+    <string name="ai_wear_points_heading">하이고인트 광택 및 마모</string>
+    <string name="ai_counterfeit_heading">위조 방지 진단</string>
+    <string name="ai_suggested_band_heading">추천 쉘돈 밴드</string>
+    <string name="ai_variety_flag_heading">다이 품종 플래그</string>
+    <string name="ai_source_live">라이브 Gemini 2.5 Flash</string>
+    <string name="ai_source_offline">오프라인 진단 기준표</string>
+    <string name="ai_close">닫기</string>
+
+    <string name="grade_title">쉘돈 및 IBNS 등급 스튜디오</string>
+    <string name="grade_mode_coin">동전 쉘돈 1–70</string>
+    <string name="grade_mode_banknote">지폐 IBNS 1–70</string>
+    <string name="grade_active_label">선택된 등급</string>
+    <string name="grade_wear_rubric_title">하이고인트 마모 진단</string>
+    <string name="grade_mint_mark_guide_title">민트마크 배치 가이드</string>
+    <string name="grade_specimen_title_label">표본 제목 (예: 1921-S 모건)</string>
+    <string name="grade_mint_mark_label">민트마크</string>
+    <string name="grade_year_label">연도</string>
+    <string name="grade_notes_label">검사 메모</string>
+    <string name="grade_save_specimen_btn">앨범에 표본 저장</string>
+    <string name="grade_saved_msg">표본이 앨범 장부에 저장되었습니다</string>
+
+    <string name="bullion_title">귀금속 녹임 및 품종 벤치</string>
+    <string name="bullion_intrinsic_floor">본질적 녹임 최저치</string>
+    <string name="bullion_pure_metal_oz">순금속 중량</string>
+    <string name="bullion_preset_coins">빠른 동전 프리셋</string>
+    <string name="bullion_gross_weight_label">총 중량 (g)</string>
+    <string name="bullion_purity_label">순도 (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">스팟 가격 (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">새 표본에 중량 사용</string>
+    <string name="bullion_variety_guide_title">다이 품종 및 VAM 체크리스트</string>
+    <string name="bullion_variety_pro_hint">Pro는 포트폴리오 전반의 검증된 품종을 추적합니다</string>
+    <string name="bullion_variety_verified">컬렉션에서 검증됨</string>
+
+    <string name="album_title">화폐학 앨범 장부</string>
+    <string name="album_search_hint">연도, 민트마크 또는 품종 검색</string>
+    <string name="album_filter_all">전체</string>
+    <string name="album_filter_coins">동전</string>
+    <string name="album_filter_banknotes">지폐</string>
+    <string name="album_filter_varieties">품종</string>
+    <string name="album_empty_title">화폐학 볼트가 비어 있습니다</string>
+    <string name="album_empty_body">매크로 루페 아래에서 동전을 검사하거나 쉘돈 등급표에서 등급을 보정하여 첫 번째 오프라인 표본을 기록하세요.</string>
+    <string name="album_empty_cta">쉘돈 스튜디오 열기</string>
+    <string name="album_portfolio_title">포트폴리오 귀금속 분석</string>
+    <string name="album_total_specimens">표본 수</string>
+    <string name="album_total_melt">총 녹임 최저치</string>
+    <string name="album_export_csv">CSV 내보내기</string>
+    <string name="album_export_json">JSON 내보내기</string>
+    <string name="album_import_json">JSON 가져오기</string>
+    <string name="album_export_pdf">딜러 PDF 시트 (Pro)</string>
+    <string name="album_export_success">내보내기 준비 완료: %1$s</string>
+    <string name="album_import_success">표본 %1$d개를 안전하게 가져왔습니다</string>
+    <string name="album_import_error">가져오기 거부됨: 유효하지 않거나 너무 큰 백업</string>
+    <string name="album_delete_title">표본을 삭제하시겠습니까?</string>
+    <string name="album_delete_body">로컬 장부에서 %1$s을(를) 제거하시겠습니까?</string>
+    <string name="album_delete_confirm">삭제</string>
+    <string name="album_cancel">취소</string>
+    <string name="album_sync_now">클라우드에 동기화</string>
+
+    <string name="settings_title">MintLoupe Studio &amp; Pro</string>
+    <string name="settings_pro_card_title">MintLoupe Pro Studio</string>
+    <string name="settings_pro_card_desc">Gemini 2.5 Flash 품종 진단, 멀티기기 클라우드 백업, 딜러 PDF 시트, 포트폴리오 분석을 잠금 해제하세요.</string>
+    <string name="settings_plan_monthly">월간 — $3.99/월</string>
+    <string name="settings_plan_yearly">연간 최고 가치 — $24.99/년</string>
+    <string name="settings_plan_lifetime">평생 스튜디오 잠금 해제 — $49.99</string>
+    <string name="settings_restore_purchases">구매 복원</string>
+    <string name="settings_billing_status">스토어 상태: %1$s</string>
+    <string name="settings_debug_pro_preview">디버그 / Pro 미리보기 테스트</string>
+    <string name="settings_debug_pro_desc">라이브 Play 스토어 결제 없이 오프라인에서 Pro 기능 미리보기</string>
+    <string name="settings_dynamic_color">머티리얼 유 다이나믹 팔레트</string>
+    <string name="settings_dynamic_color_desc">다크룸 스튜디오의 황동 및 녹청 색상을 배경화면 색상으로 대체</string>
+    <string name="settings_cloud_title">선택적 클라우드 동기화 (테넌트 인증)</string>
+    <string name="settings_cloud_signed_out">로컬 오프라인 볼트 활성화됨. 기기 간 동기화를 원하시면 선택적으로 로그인하세요.</string>
+    <string name="settings_cloud_signed_in">%1$s(으)로 로그인됨</string>
+    <string name="settings_cloud_signin_btn">Google로 로그인</string>
+    <string name="settings_cloud_signout_btn">로그아웃</string>
+    <string name="settings_privacy_note" formatted="false">핵심 루페, 쉘돈 평가표, 녹임 계산, 로컬 CSV 내보내기는 광고 없이 100% 오프라인으로 작동합니다.</string>
+    <string name="settings_close">완료</string>
+</resources>

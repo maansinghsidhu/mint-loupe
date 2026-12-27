@@ -1,0 +1,8 @@
+MintLoupe est le studio optique et banc numismatique de poche pour les collectionneurs de pièces et billets, conçu pour fonctionner 100 % hors-ligne en bourses et conventions.
+
+POINTS FORTS :
+- Loupe Macro de Chambre Noire : Éclairage LED rasant réglable et filtres optiques (naturel, rasant, inversion, relief) pour examiner les ateliers de frappe.
+- Studio de Notation Sheldon et IBNS (1-70) : Barèmes détaillés d'usure des points hauts.
+- Calculateur de Métal et Fonte : Valeurs intrinsèques en direct et listes de contrôle VAM.
+- Registre Album Numismatique : Coffre local sécurisé avec export CSV et fiches PDF marchands.
+- Intelligence Gemini Flash : Inspection optionnelle par IA des variétés et ateliers.

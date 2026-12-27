@@ -1,0 +1,1 @@
+- Versão inicial com lupa macro, escala Sheldon de 1-70 e cálculo de fusão offline.
