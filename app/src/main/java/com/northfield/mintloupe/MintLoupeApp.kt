@@ -9,8 +9,13 @@ import com.northfield.mintloupe.data.local.LocalVaultRepository
 import com.northfield.mintloupe.data.local.MintLoupeDatabase
 import com.northfield.mintloupe.data.local.PreferencesRepository
 
-class AppContainer(application: Application) {
-    val database: MintLoupeDatabase by lazy { MintLoupeDatabase.getInstance(application) }
+class AppContainer(
+    application: Application,
+    private val databaseOverride: MintLoupeDatabase? = null,
+) {
+    val database: MintLoupeDatabase by lazy {
+        databaseOverride ?: MintLoupeDatabase.getInstance(application)
+    }
     val vaultRepository: LocalVaultRepository by lazy { LocalVaultRepository(database.specimenDao()) }
     val preferencesRepository: PreferencesRepository by lazy { PreferencesRepository(application) }
     val billingRepository: BillingRepository by lazy { BillingRepository(application) }

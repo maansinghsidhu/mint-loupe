@@ -8,10 +8,14 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextReplacement
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
+import com.northfield.mintloupe.AppContainer
 import com.northfield.mintloupe.MintLoupeApp
 import com.northfield.mintloupe.MintLoupeRootShell
+import com.northfield.mintloupe.data.local.MintLoupeDatabase
 import com.northfield.mintloupe.ui.theme.MintLoupeTheme
+import java.util.concurrent.Executor
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
@@ -26,7 +30,12 @@ class MintLoupeComposeUiTest {
 
     private fun launchShell(): MintLoupeViewModel {
         val app = ApplicationProvider.getApplicationContext<MintLoupeApp>()
-        val vm = MintLoupeViewModel(app)
+        val db = Room.inMemoryDatabaseBuilder(app, MintLoupeDatabase::class.java)
+            .allowMainThreadQueries()
+            .setQueryExecutor(Executor { it.run() })
+            .setTransactionExecutor(Executor { it.run() })
+            .build()
+        val vm = MintLoupeViewModel(app, AppContainer(app, databaseOverride = db))
         composeRule.setContent {
             val state = vm.uiState.collectAsStateWithLifecycle().value
             val msg = vm.snackbar.collectAsStateWithLifecycle().value
@@ -62,6 +71,7 @@ class MintLoupeComposeUiTest {
         composeRule.onNodeWithTag("input_specimen_title").performScrollTo().performTextReplacement("1889-CC Morgan")
         composeRule.onNodeWithTag("btn_save_specimen").performScrollTo().performClick()
         composeRule.waitUntil(timeoutMillis = 5_000) {
+            Thread.sleep(15)
             vm.uiState.value.specimens.isNotEmpty()
         }
         composeRule.waitForIdle()
@@ -72,6 +82,7 @@ class MintLoupeComposeUiTest {
         composeRule.onNodeWithTag("btn_settings").performClick()
         composeRule.onNodeWithTag("switch_debug_pro").performScrollTo().performClick()
         composeRule.waitUntil(timeoutMillis = 5_000) {
+            Thread.sleep(15)
             vm.uiState.value.isProActive
         }
         composeRule.onNodeWithTag("btn_close_settings").performClick()
@@ -79,6 +90,7 @@ class MintLoupeComposeUiTest {
         composeRule.onNodeWithTag("nav_loupe").performClick()
         composeRule.onNodeWithTag("btn_ai_inspect").performScrollTo().performClick()
         composeRule.waitUntil(timeoutMillis = 5_000) {
+            Thread.sleep(15)
             vm.uiState.value.workbench.latestAiResult != null
         }
         composeRule.waitForIdle()
