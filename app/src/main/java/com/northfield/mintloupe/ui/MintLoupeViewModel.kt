@@ -396,16 +396,28 @@ class MintLoupeViewModel @JvmOverloads constructor(
         if (workbenchFlow.value.isAiInspecting) return
         workbenchFlow.update { it.copy(isAiInspecting = true) }
         viewModelScope.launch {
-            val bitmap = renderOpticalCalibrationBitmap(state.workbench.rakingAngleDeg)
-            val result = container.aiVarietyRepository.inspectSpecimen(
-                series = state.selectedSeries,
-                grade = state.workbench.sheldonScore,
-                filterMode = state.workbench.filterMode,
-                rakingAngleDeg = state.workbench.rakingAngleDeg,
-                zoomLevel = state.workbench.zoomLevel,
-                specimenBitmap = bitmap,
-            )
-            bitmap.recycle()
+            val result = runCatching {
+                val bitmap = renderOpticalCalibrationBitmap(state.workbench.rakingAngleDeg)
+                try {
+                    container.aiVarietyRepository.inspectSpecimen(
+                        series = state.selectedSeries,
+                        grade = state.workbench.sheldonScore,
+                        filterMode = state.workbench.filterMode,
+                        rakingAngleDeg = state.workbench.rakingAngleDeg,
+                        zoomLevel = state.workbench.zoomLevel,
+                        specimenBitmap = bitmap,
+                    )
+                } finally {
+                    bitmap.recycle()
+                }
+            }.getOrElse {
+                NumismaticEngine.offlineFallbackInspection(
+                    series = state.selectedSeries,
+                    grade = state.workbench.sheldonScore,
+                    filterMode = state.workbench.filterMode,
+                    rakingAngleDeg = state.workbench.rakingAngleDeg,
+                )
+            }
             workbenchFlow.update {
                 it.copy(
                     isAiInspecting = false,

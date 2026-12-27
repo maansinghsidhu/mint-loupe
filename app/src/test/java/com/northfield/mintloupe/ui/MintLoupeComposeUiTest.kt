@@ -17,6 +17,7 @@ import com.northfield.mintloupe.MintLoupeApp
 import com.northfield.mintloupe.MintLoupeRootShell
 import com.northfield.mintloupe.data.local.MintLoupeDatabase
 import com.northfield.mintloupe.ui.theme.MintLoupeTheme
+import kotlinx.coroutines.Dispatchers
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
@@ -36,7 +37,14 @@ class MintLoupeComposeUiTest {
             .setQueryExecutor { it.run() }
             .setTransactionExecutor { it.run() }
             .build()
-        val vm = MintLoupeViewModel(app, AppContainer(app, databaseOverride = db))
+        val vm = MintLoupeViewModel(
+            app,
+            AppContainer(
+                app,
+                databaseOverride = db,
+                aiDispatcherOverride = Dispatchers.Main.immediate,
+            ),
+        )
         composeRule.setContent {
             val state = vm.uiState.collectAsStateWithLifecycle().value
             val msg = vm.snackbar.collectAsStateWithLifecycle().value
@@ -72,7 +80,6 @@ class MintLoupeComposeUiTest {
         composeRule.onNodeWithTag("input_specimen_title").performScrollTo().performTextReplacement("1889-CC Morgan")
         composeRule.onNodeWithTag("btn_save_specimen").performScrollTo().performClick()
         composeRule.waitUntil(timeoutMillis = 5_000) {
-            Thread.sleep(15)
             vm.uiState.value.specimens.isNotEmpty()
         }
         composeRule.waitForIdle()
@@ -87,7 +94,6 @@ class MintLoupeComposeUiTest {
             .performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitForIdle()
         composeRule.waitUntil(timeoutMillis = 5_000) {
-            Thread.sleep(15)
             vm.uiState.value.isProActive
         }
         composeRule.onNodeWithTag("btn_close_settings")
@@ -100,7 +106,6 @@ class MintLoupeComposeUiTest {
             .performScrollTo()
             .performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitUntil(timeoutMillis = 5_000) {
-            Thread.sleep(15)
             vm.uiState.value.workbench.latestAiResult != null
         }
         composeRule.waitForIdle()

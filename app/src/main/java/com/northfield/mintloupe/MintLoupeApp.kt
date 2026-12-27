@@ -8,10 +8,13 @@ import com.northfield.mintloupe.data.firebase.CloudSyncRepository
 import com.northfield.mintloupe.data.local.LocalVaultRepository
 import com.northfield.mintloupe.data.local.MintLoupeDatabase
 import com.northfield.mintloupe.data.local.PreferencesRepository
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
 
 class AppContainer(
     application: Application,
     private val databaseOverride: MintLoupeDatabase? = null,
+    private val aiDispatcherOverride: CoroutineDispatcher = Dispatchers.IO,
 ) {
     val database: MintLoupeDatabase by lazy {
         databaseOverride ?: MintLoupeDatabase.getInstance(application)
@@ -20,7 +23,9 @@ class AppContainer(
     val preferencesRepository: PreferencesRepository by lazy { PreferencesRepository(application) }
     val billingRepository: BillingRepository by lazy { BillingRepository(application) }
     val cloudSyncRepository: CloudSyncRepository by lazy { CloudSyncRepository(application) }
-    val aiVarietyRepository: AiVarietyRepository by lazy { AiVarietyRepository(application) }
+    val aiVarietyRepository: AiVarietyRepository by lazy {
+        AiVarietyRepository(application, aiDispatcherOverride)
+    }
     val dealerPdfGenerator: DealerPdfGenerator by lazy { DealerPdfGenerator(application) }
 }
 

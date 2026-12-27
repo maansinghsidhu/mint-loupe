@@ -12,10 +12,14 @@ import com.northfield.mintloupe.domain.AiVarietyInspection
 import com.northfield.mintloupe.domain.CoinSeries
 import com.northfield.mintloupe.domain.NumismaticEngine
 import com.northfield.mintloupe.domain.OpticalFilterMode
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-class AiVarietyRepository(private val context: Context) {
+class AiVarietyRepository(
+    private val context: Context,
+    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
+) {
     private val appContext = context.applicationContext
 
     suspend fun inspectSpecimen(
@@ -25,7 +29,7 @@ class AiVarietyRepository(private val context: Context) {
         rakingAngleDeg: Int,
         zoomLevel: Float,
         specimenBitmap: Bitmap? = null,
-    ): AiVarietyInspection = withContext(Dispatchers.IO) {
+    ): AiVarietyInspection = withContext(ioDispatcher) {
         val fallback = NumismaticEngine.offlineFallbackInspection(
             series = series,
             grade = grade,
