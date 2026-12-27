@@ -1,11 +1,13 @@
 package com.northfield.mintloupe.ui
 
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextReplacement
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.room.Room
@@ -80,13 +82,16 @@ class MintLoupeComposeUiTest {
         // Enable Debug Pro Preview and run AI Mint-Mark Inspection
         composeRule.onNodeWithTag("btn_settings").performClick()
         composeRule.waitForIdle()
-        composeRule.onNodeWithTag("switch_debug_pro").performScrollTo().performClick()
+        composeRule.onNodeWithTag("switch_debug_pro")
+            .performScrollTo()
+            .performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitForIdle()
         composeRule.waitUntil(timeoutMillis = 5_000) {
             Thread.sleep(15)
             vm.uiState.value.isProActive
         }
-        composeRule.onNodeWithTag("btn_close_settings").performClick()
+        composeRule.onNodeWithTag("btn_close_settings")
+            .performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitForIdle()
 
         composeRule.onNodeWithTag("nav_loupe").performClick()
@@ -97,6 +102,7 @@ class MintLoupeComposeUiTest {
         }
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("ai_result_source_badge").assertIsDisplayed()
-        composeRule.onNodeWithTag("btn_close_ai_dialog").performClick()
+        composeRule.onNodeWithTag("btn_close_ai_dialog")
+            .performSemanticsAction(SemanticsActions.OnClick)
     }
 }
