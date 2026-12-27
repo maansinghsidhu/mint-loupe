@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_loupe_label">Lupa Macro Numismática</string>
+    <string name="shortcut_loupe_short">Lupa</string>
+    <string name="shortcut_loupe_long">Abrir Lupa Macro Numismática</string>
+    <string name="shortcut_grade_short">Sheldon</string>
+    <string name="shortcut_grade_long">Abrir Escala Sheldon</string>
+    <string name="shortcut_bullion_short">Calculadora de Fundição</string>
+    <string name="shortcut_bullion_long">Abrir Calculadora de Metal Precioso</string>
+
+    <string name="nav_loupe">Lupa</string>
+    <string name="nav_grade">Avaliar</string>
+    <string name="nav_bullion">Metal</string>
+    <string name="nav_album">Álbum</string>
+
+    <string name="badge_free">Bancada Gratuita</string>
+    <string name="badge_pro_active">Studio Pro</string>
+    <string name="badge_pro_preview">Visualização Pro</string>
+    <string name="cd_open_settings">Abrir configurações e Studio Pro</string>
+    <string name="cd_toggle_torch">Alternar lanterna lateral</string>
+    <string name="cd_capture_loupe">Capturar quadro do exemplar</string>
+
+    <string name="loupe_subtitle">Bancada Óptica Macro de Câmara Escura</string>
+    <string name="loupe_camera_ready">Feed macro ao vivo pronto</string>
+    <string name="loupe_stage_fallback">Platina de Calibração Óptica (ative a câmera para macro ao vivo)</string>
+    <string name="loupe_enable_camera">Ativar Câmera</string>
+    <string name="loupe_zoom_label">Ampliação %1$dx</string>
+    <string name="loupe_raking_angle_label">Azimute Lateral %1$d°</string>
+    <string name="loupe_contrast_label">Ganho de Borda %1$d</string>
+    <string name="loupe_filter_natural">Natural</string>
+    <string name="loupe_filter_raking">Lateral</string>
+    <string name="loupe_filter_invert">Invertido</string>
+    <string name="loupe_filter_edge">Relevo</string>
+    <string name="loupe_specimen_label">Exemplar de Referência</string>
+    <string name="loupe_ai_inspect_btn">Verificação IA de Variedade e Marca &amp; Cunhagem</string>
+    <string name="loupe_ai_running">Inspecionando marca de cunhagem e relevo...</string>
+    <string name="loupe_save_frame_btn">Registrar no Álbum</string>
+    <string name="loupe_captured_msg">Instantânea do exemplar salva na bancada</string>
+    <string name="loupe_ai_pro_upsell">Desbloqueie o Inspetor Gemini 2.5 Flash com o Pro</string>
+
+    <string name="ai_result_title">Diagnóstico de Variedade Macro Gemini</string>
+    <string name="ai_mint_mark_heading">Avaliação de Marca de Cunhagem</string>
+    <string name="ai_wear_points_heading">Brilho e Desgaste em Pontos Altos</string>
+    <string name="ai_counterfeit_heading">Diagnóstico de Contrafação</string>
+    <string name="ai_suggested_band_heading">Banda Sheldon Sugerida</string>
+    <string name="ai_variety_flag_heading">Indicador de Variedade de Cunho</string>
+    <string name="ai_source_live">Gemini 2.5 Flash ao Vivo</string>
+    <string name="ai_source_offline">Rubrica de Diagnóstico Offline</string>
+    <string name="ai_close">Fechar</string>
+
+    <string name="grade_title">Studio de Graduação Sheldon &amp; IBNS</string>
+    <string name="grade_mode_coin">Moeda Sheldon 1–70</string>
+    <string name="grade_mode_banknote">Cédula IBNS 1–70</string>
+    <string name="grade_active_label">Grau Selecionado</string>
+    <string name="grade_wear_rubric_title">Diagnóstico de Desgaste em Pontos Altos</string>
+    <string name="grade_mint_mark_guide_title">Guia de Localização de Marca</string>
+    <string name="grade_specimen_title_label">Título do Exemplar (ex: Morgan 1921-S)</string>
+    <string name="grade_mint_mark_label">Marca de Cunhagem</string>
+    <string name="grade_year_label">Ano</string>
+    <string name="grade_notes_label">Notas de Inspeção</string>
+    <string name="grade_save_specimen_btn">Salvar Exemplar no Álbum</string>
+    <string name="grade_saved_msg">Exemplar salvo no registro do Álbum</string>
+
+    <string name="bullion_title">Bancada de Fundição e Variedades</string>
+    <string name="bullion_intrinsic_floor">Piso de Fusão Intrínseco</string>
+    <string name="bullion_pure_metal_oz">Peso de Metal Puro</string>
+    <string name="bullion_preset_coins">Moedas Predefinidas</string>
+    <string name="bullion_gross_weight_label">Peso Bruto (g)</string>
+    <string name="bullion_purity_label">Toque / Pureza (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">Preço Spot (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">Usar Peso em Novo Exemplar</string>
+    <string name="bullion_variety_guide_title">Lista de Verificação de Variedades e VAM</string>
+    <string name="bullion_variety_pro_hint">O Pro rastreia variedades verificadas em sua coleção</string>
+    <string name="bullion_variety_verified">Verificado na Coleção</string>
+
+    <string name="album_title">Registro Numismático de Álbum</string>
+    <string name="album_search_hint">Buscar ano, marca ou variedade</string>
+    <string name="album_filter_all">Todos</string>
+    <string name="album_filter_coins">Moedas</string>
+    <string name="album_filter_banknotes">Cédulas</string>
+    <string name="album_filter_varieties">Variedades</string>
+    <string name="album_empty_title">Seu Cofre Numismático Está Vazio</string>
+    <string name="album_empty_body">Inspecione uma moeda sob a lupa macro ou calibre um grau na escala Sheldon para registrar seu primeiro exemplar offline.</string>
+    <string name="album_empty_cta">Abrir Studio Sheldon</string>
+    <string name="album_portfolio_title">Análise de Metais da Carteira</string>
+    <string name="album_total_specimens">Exemplares</string>
+    <string name="album_total_melt">Piso de Fusão Total</string>
+    <string name="album_export_csv">Exportar CSV</string>
+    <string name="album_export_json">Exportar JSON</string>
+    <string name="album_import_json">Importar JSON</string>
+    <string name="album_export_pdf">Folha PDF de Negociante (Pro)</string>
+    <string name="album_export_success">Exportação pronta: %1$s</string>
+    <string name="album_import_success">%1$d exemplares importados com segurança</string>
+    <string name="album_import_error">Importação rejeitada: backup inválido ou grande demais</string>
+    <string name="album_delete_title">Excluir Exemplar?</string>
+    <string name="album_delete_body">Remover %1$s do seu registro local?</string>
+    <string name="album_delete_confirm">Excluir</string>
+    <string name="album_cancel">Cancelar</string>
+    <string name="album_sync_now">Sincronizar com a Nuvem</string>
+
+    <string name="settings_title">MintLoupe Studio &amp; Pro</string>
+    <string name="settings_pro_card_title">MintLoupe Pro Studio</string>
+    <string name="settings_pro_card_desc">Desbloqueie diagnósticos de variedades Gemini 2.5 Flash, backup em nuvem multidispositivo, folhas PDF para negociantes e análises de carteira.</string>
+    <string name="settings_plan_monthly">Mensal — $3.99/mês</string>
+    <string name="settings_plan_yearly">Anual Melhor Valor — $24.99/ano</string>
+    <string name="settings_plan_lifetime">Desbloqueio Vitalício Studio — $49.99</string>
+    <string name="settings_restore_purchases">Restaurar Compras</string>
+    <string name="settings_billing_status">Status da Loja: %1$s</string>
+    <string name="settings_debug_pro_preview">Depurar / Testar Visualização Pro</string>
+    <string name="settings_debug_pro_desc">Visualizar recursos Pro offline sem faturamento do Google Play</string>
+    <string name="settings_dynamic_color">Paleta Dinâmica Material You</string>
+    <string name="settings_dynamic_color_desc">Substituir latão e zinabre do estúdio pelas cores do papel de parede</string>
+    <string name="settings_cloud_title">Sincronização Cloud Opcional (Autenticação Tenant)</string>
+    <string name="settings_cloud_signed_out">Cofre local offline ativo. Entre opcionalmente para sincronizar entre dispositivos.</string>
+    <string name="settings_cloud_signed_in">Sincronizado como %1$s</string>
+    <string name="settings_cloud_signin_btn">Entrar com o Google</string>
+    <string name="settings_cloud_signout_btn">Sair</string>
+    <string name="settings_privacy_note" formatted="false">Lupa principal, rubrica Sheldon, cálculo de fusão e exportação CSV funcionam 100% offline e sem anúncios.</string>
+    <string name="settings_close">Concluído</string>
+</resources>

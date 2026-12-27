@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MintLoupe</string>
+    <string name="tile_loupe_label">Macro Coin Loupe</string>
+    <string name="shortcut_loupe_short">Loupe</string>
+    <string name="shortcut_loupe_long">Open Macro Coin Loupe</string>
+    <string name="shortcut_grade_short">Sheldon</string>
+    <string name="shortcut_grade_long">Open Sheldon Grade Ladder</string>
+    <string name="shortcut_bullion_short">Melt Calc</string>
+    <string name="shortcut_bullion_long">Open Bullion Melt Calculator</string>
+
+    <string name="nav_loupe">Loupe</string>
+    <string name="nav_grade">Grade</string>
+    <string name="nav_bullion">Bullion</string>
+    <string name="nav_album">Album</string>
+
+    <string name="badge_free">Free Bench</string>
+    <string name="badge_pro_active">Pro Studio</string>
+    <string name="badge_pro_preview">Pro Preview</string>
+    <string name="cd_open_settings">Open Settings and Pro Studio</string>
+    <string name="cd_toggle_torch">Toggle raking torch light</string>
+    <string name="cd_capture_loupe">Capture specimen frame</string>
+
+    <string name="loupe_subtitle">Darkroom Macro Optical Bench</string>
+    <string name="loupe_camera_ready">Live macro feed ready</string>
+    <string name="loupe_stage_fallback">Optical Calibration Stage (enable camera for live macro)</string>
+    <string name="loupe_enable_camera">Enable Camera</string>
+    <string name="loupe_zoom_label">Magnification %1$dx</string>
+    <string name="loupe_raking_angle_label">Raking Azimuth %1$d deg</string>
+    <string name="loupe_contrast_label">Edge Gain %1$d</string>
+    <string name="loupe_filter_natural">Natural</string>
+    <string name="loupe_filter_raking">Raking</string>
+    <string name="loupe_filter_invert">Invert</string>
+    <string name="loupe_filter_edge">Relief</string>
+    <string name="loupe_specimen_label">Reference Specimen</string>
+    <string name="loupe_ai_inspect_btn">AI Variety &amp; Mint-Mark Check</string>
+    <string name="loupe_ai_running">Inspecting mint mark and die relief...</string>
+    <string name="loupe_save_frame_btn">Log to Album</string>
+    <string name="loupe_captured_msg">Specimen snapshot logged to inspection bench</string>
+    <string name="loupe_ai_pro_upsell">Unlock Gemini 2.5 Flash Mint-Mark Inspector with Pro</string>
+
+    <string name="ai_result_title">Gemini Macro Variety Diagnostic</string>
+    <string name="ai_mint_mark_heading">Mint Mark Assessment</string>
+    <string name="ai_wear_points_heading">High-Point Luster &amp; Wear</string>
+    <string name="ai_counterfeit_heading">Counterfeit Diagnostics</string>
+    <string name="ai_suggested_band_heading">Suggested Sheldon Band</string>
+    <string name="ai_variety_flag_heading">Die Variety Flag</string>
+    <string name="ai_source_live">Live Gemini 2.5 Flash</string>
+    <string name="ai_source_offline">Offline Diagnostic Rubric</string>
+    <string name="ai_close">Close</string>
+
+    <string name="grade_title">Sheldon &amp; IBNS Grade Studio</string>
+    <string name="grade_mode_coin">Coin Sheldon 1–70</string>
+    <string name="grade_mode_banknote">Banknote IBNS 1–70</string>
+    <string name="grade_active_label">Selected Grade</string>
+    <string name="grade_wear_rubric_title">High-Point Wear Diagnostic</string>
+    <string name="grade_mint_mark_guide_title">Mint Mark Placement Guide</string>
+    <string name="grade_specimen_title_label">Specimen Title (e.g. 1921-S Morgan)</string>
+    <string name="grade_mint_mark_label">Mint Mark</string>
+    <string name="grade_year_label">Year</string>
+    <string name="grade_notes_label">Inspection Notes</string>
+    <string name="grade_save_specimen_btn">Save Specimen to Album</string>
+    <string name="grade_saved_msg">Specimen saved to Album ledger</string>
+
+    <string name="bullion_title">Bullion Melt &amp; Variety Bench</string>
+    <string name="bullion_intrinsic_floor">Intrinsic Melt Floor</string>
+    <string name="bullion_pure_metal_oz">Pure Metal Weight</string>
+    <string name="bullion_preset_coins">Quick Coin Presets</string>
+    <string name="bullion_gross_weight_label">Gross Weight (g)</string>
+    <string name="bullion_purity_label">Fineness (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">Spot Price (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">Use Weight in New Specimen</string>
+    <string name="bullion_variety_guide_title">Die Variety &amp; VAM Checklist</string>
+    <string name="bullion_variety_pro_hint">Pro tracks verified variety hits across your portfolio</string>
+    <string name="bullion_variety_verified">Verified in Collection</string>
+
+    <string name="album_title">Numismatic Album Ledger</string>
+    <string name="album_search_hint">Search year, mint mark, or variety</string>
+    <string name="album_filter_all">All</string>
+    <string name="album_filter_coins">Coins</string>
+    <string name="album_filter_banknotes">Notes</string>
+    <string name="album_filter_varieties">Varieties</string>
+    <string name="album_empty_title">Your Numismatic Vault Is Empty</string>
+    <string name="album_empty_body">Inspect a coin under the macro loupe or calibrate a grade on the Sheldon ladder to log your first specimen offline.</string>
+    <string name="album_empty_cta">Open Sheldon Studio</string>
+    <string name="album_portfolio_title">Portfolio Metal Analytics</string>
+    <string name="album_total_specimens">Specimens</string>
+    <string name="album_total_melt">Total Melt Floor</string>
+    <string name="album_export_csv">Export CSV</string>
+    <string name="album_export_json">Export JSON</string>
+    <string name="album_import_json">Import JSON</string>
+    <string name="album_export_pdf">Dealer PDF Sheet (Pro)</string>
+    <string name="album_export_success">Export ready: %1$s</string>
+    <string name="album_import_success">Imported %1$d specimens safely</string>
+    <string name="album_import_error">Import rejected: invalid or oversized backup</string>
+    <string name="album_delete_title">Delete Specimen?</string>
+    <string name="album_delete_body">Remove %1$s from your local ledger?</string>
+    <string name="album_delete_confirm">Delete</string>
+    <string name="album_cancel">Cancel</string>
+    <string name="album_sync_now">Sync to Cloud</string>
+
+    <string name="settings_title">MintLoupe Studio &amp; Pro</string>
+    <string name="settings_pro_card_title">MintLoupe Pro Studio</string>
+    <string name="settings_pro_card_desc">Unlock Gemini 2.5 Flash variety diagnostics, multi-device cloud backup, dealer PDF sheets, and portfolio analytics.</string>
+    <string name="settings_plan_monthly">Monthly — $3.99/mo</string>
+    <string name="settings_plan_yearly">Annual Best Value — $24.99/yr</string>
+    <string name="settings_plan_lifetime">Lifetime Studio Unlock — $49.99</string>
+    <string name="settings_restore_purchases">Restore Purchases</string>
+    <string name="settings_billing_status">Store Status: %1$s</string>
+    <string name="settings_debug_pro_preview">Debug / Test Pro Preview</string>
+    <string name="settings_debug_pro_desc">Preview Pro features offline without live Play Store billing</string>
+    <string name="settings_dynamic_color">Material You Dynamic Palette</string>
+    <string name="settings_dynamic_color_desc">Override Darkroom Studio brass &amp; verdigris with wallpaper colors</string>
+    <string name="settings_cloud_title">Optional Cloud Sync (Tenant Auth)</string>
+    <string name="settings_cloud_signed_out">Local offline vault active. Sign in optionally to sync across devices.</string>
+    <string name="settings_cloud_signed_in">Synced as %1$s</string>
+    <string name="settings_cloud_signin_btn">Sign in with Google</string>
+    <string name="settings_cloud_signout_btn">Sign Out</string>
+    <string name="settings_privacy_note" formatted="false">Core loupe, Sheldon rubric, melt math, and local CSV export always work 100% offline with zero ads.</string>
+    <string name="settings_close">Done</string>
+</resources>

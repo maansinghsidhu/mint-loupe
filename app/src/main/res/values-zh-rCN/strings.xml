@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MintLoupe</string>
+    <string name="tile_loupe_label">微距钱币放大镜</string>
+    <string name="shortcut_loupe_short">放大镜</string>
+    <string name="shortcut_loupe_long">打开微距钱币放大镜</string>
+    <string name="shortcut_grade_short">谢尔顿</string>
+    <string name="shortcut_grade_long">打开谢尔顿评级阶梯</string>
+    <string name="shortcut_bullion_short">熔值计算</string>
+    <string name="shortcut_bullion_long">打开贵金属熔值计算器</string>
+
+    <string name="nav_loupe">放大镜</string>
+    <string name="nav_grade">评级</string>
+    <string name="nav_bullion">贵金属</string>
+    <string name="nav_album">相册</string>
+
+    <string name="badge_free">免费工作台</string>
+    <string name="badge_pro_active">专业工作室</string>
+    <string name="badge_pro_preview">专业预览</string>
+    <string name="cd_open_settings">打开设置与专业工作室</string>
+    <string name="cd_toggle_torch">切换侧光照明灯</string>
+    <string name="cd_capture_loupe">拍摄标本帧</string>
+
+    <string name="loupe_subtitle">暗室微距光学工作台</string>
+    <string name="loupe_camera_ready">实时微距画面就绪</string>
+    <string name="loupe_stage_fallback">光学校准台 (请启用相机以使用实时微距)</string>
+    <string name="loupe_enable_camera">启用相机</string>
+    <string name="loupe_zoom_label">放大倍率 %1$dx</string>
+    <string name="loupe_raking_angle_label">侧光方位角 %1$d度</string>
+    <string name="loupe_contrast_label">边缘增益 %1$d</string>
+    <string name="loupe_filter_natural">自然</string>
+    <string name="loupe_filter_raking">侧光</string>
+    <string name="loupe_filter_invert">反转</string>
+    <string name="loupe_filter_edge">浮雕</string>
+    <string name="loupe_specimen_label">参考标本</string>
+    <string name="loupe_ai_inspect_btn">AI版别与 mint-mark 检查</string>
+    <string name="loupe_ai_running">正在检查铸币厂标记与模具浮雕...</string>
+    <string name="loupe_save_frame_btn">记录到相册</string>
+    <string name="loupe_captured_msg">标本快照已记录至检验工作台</string>
+    <string name="loupe_ai_pro_upsell">使用 Pro 解锁 Gemini 2.5 Flash 铸币标记检查器</string>
+
+    <string name="ai_result_title">Gemini 微距版别诊断</string>
+    <string name="ai_mint_mark_heading">铸币厂标记评估</string>
+    <string name="ai_wear_points_heading">高点光泽与磨损</string>
+    <string name="ai_counterfeit_heading">防伪诊断</string>
+    <string name="ai_suggested_band_heading">建议谢尔顿区间</string>
+    <string name="ai_variety_flag_heading">模具版别标记</string>
+    <string name="ai_source_live">实时 Gemini 2.5 Flash</string>
+    <string name="ai_source_offline">离线诊断准则</string>
+    <string name="ai_close">关闭</string>
+
+    <string name="grade_title">谢尔顿与 IBNS 评级工作室</string>
+    <string name="grade_mode_coin">钱币 谢尔顿 1–70</string>
+    <string name="grade_mode_banknote">纸币 IBNS 1–70</string>
+    <string name="grade_active_label">已选等级</string>
+    <string name="grade_wear_rubric_title">高点磨损诊断</string>
+    <string name="grade_mint_mark_guide_title">铸币标记位置指南</string>
+    <string name="grade_specimen_title_label">标本标题 (例如 1921-S 摩根)</string>
+    <string name="grade_mint_mark_label">铸币厂标记</string>
+    <string name="grade_year_label">年份</string>
+    <string name="grade_notes_label">检验备注</string>
+    <string name="grade_save_specimen_btn">保存标本至相册</string>
+    <string name="grade_saved_msg">标本已保存至相册台账</string>
+
+    <string name="bullion_title">贵金属熔值与版别工作台</string>
+    <string name="bullion_intrinsic_floor">内在熔值底线</string>
+    <string name="bullion_pure_metal_oz">纯金属重量</string>
+    <string name="bullion_preset_coins">快捷钱币预设</string>
+    <string name="bullion_gross_weight_label">总重量 (g)</string>
+    <string name="bullion_purity_label">成色 (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">现货价格 (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">在新标本中使用重量</string>
+    <string name="bullion_variety_guide_title">模具版别与 VAM 检查清单</string>
+    <string name="bullion_variety_pro_hint">Pro 版可追踪整个藏品组合中的已核实版别</string>
+    <string name="bullion_variety_verified">藏品中已核实</string>
+
+    <string name="album_title">钱币学相册台账</string>
+    <string name="album_search_hint">搜索年份、铸币标记或版别</string>
+    <string name="album_filter_all">全部</string>
+    <string name="album_filter_coins">钱币</string>
+    <string name="album_filter_banknotes">纸币</string>
+    <string name="album_filter_varieties">版别</string>
+    <string name="album_empty_title">您的钱币宝库是空的</string>
+    <string name="album_empty_body">在微距放大镜下检查钱币，或在谢尔顿阶梯上校准等级，以记录您的第一个离线标本。</string>
+    <string name="album_empty_cta">打开谢尔顿工作室</string>
+    <string name="album_portfolio_title">贵金属资产组合分析</string>
+    <string name="album_total_specimens">标本总数</string>
+    <string name="album_total_melt">总熔值底线</string>
+    <string name="album_export_csv">导出 CSV</string>
+    <string name="album_export_json">导出 JSON</string>
+    <string name="album_import_json">导入 JSON</string>
+    <string name="album_export_pdf">牌商 PDF 报表 (Pro)</string>
+    <string name="album_export_success">导出就绪: %1$s</string>
+    <string name="album_import_success">已安全导入 %1$d 个标本</string>
+    <string name="album_import_error">导入被拒绝: 备份无效或过大</string>
+    <string name="album_delete_title">删除标本？</string>
+    <string name="album_delete_body">从本地台账中移除 %1$s？</string>
+    <string name="album_delete_confirm">删除</string>
+    <string name="album_cancel">取消</string>
+    <string name="album_sync_now">同步至云端</string>
+
+    <string name="settings_title">MintLoupe 工作室与专业版</string>
+    <string name="settings_pro_card_title">MintLoupe 专业工作室</string>
+    <string name="settings_pro_card_desc">解锁 Gemini 2.5 Flash 版别诊断、多设备云端备份、牌商 PDF 报表以及资产组合分析。</string>
+    <string name="settings_plan_monthly">包月 — $3.99/月</string>
+    <string name="settings_plan_yearly">年度超值 — $24.99/年</string>
+    <string name="settings_plan_lifetime">终身工作室解锁 — $49.99</string>
+    <string name="settings_restore_purchases">恢复购买</string>
+    <string name="settings_billing_status">商店状态: %1$s</string>
+    <string name="settings_debug_pro_preview">调试 / 测试专业版预览</string>
+    <string name="settings_debug_pro_desc">在无实时 Google Play 计费的情况下离线预览专业功能</string>
+    <string name="settings_dynamic_color">Material You 动态调色板</string>
+    <string name="settings_dynamic_color_desc">使用壁纸颜色覆盖暗室工作室的黄铜与铜绿配色</string>
+    <string name="settings_cloud_title">可选云端同步 (租户认证)</string>
+    <string name="settings_cloud_signed_out">本地离线宝库处于活动状态。可选择登录以在多设备间同步。</string>
+    <string name="settings_cloud_signed_in">已以 %1$s 身份登录</string>
+    <string name="settings_cloud_signin_btn">使用 Google 登录</string>
+    <string name="settings_cloud_signout_btn">登出</string>
+    <string name="settings_privacy_note" formatted="false">核心放大镜、谢尔顿准则、熔值计算和本地 CSV 导出完全离线运行，100% 无广告。</string>
+    <string name="settings_close">完成</string>
+</resources>

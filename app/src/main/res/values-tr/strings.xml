@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_loupe_label">Makro Sikke Büyüteci</string>
+    <string name="shortcut_loupe_short">Büyüteç</string>
+    <string name="shortcut_loupe_long">Makro Sikke Büyütecini Aç</string>
+    <string name="shortcut_grade_short">Sheldon</string>
+    <string name="shortcut_grade_long">Sheldon Derecelendirme Merdivenini Aç</string>
+    <string name="shortcut_bullion_short">Maden Hesabı</string>
+    <string name="shortcut_bullion_long">Külçe Maden Hesaplayıcısını Aç</string>
+
+    <string name="nav_loupe">Büyüteç</string>
+    <string name="nav_grade">Derece</string>
+    <string name="nav_bullion">Külçe</string>
+    <string name="nav_album">Albüm</string>
+
+    <string name="badge_free">Ücretsiz Tezgah</string>
+    <string name="badge_pro_active">Pro Stüdyo</string>
+    <string name="badge_pro_preview">Pro Önizleme</string>
+    <string name="cd_open_settings">Ayarları ve Pro Stüdyoyu Aç</string>
+    <string name="cd_toggle_torch">Yanal aydınlatma ışığını aç/kapat</string>
+    <string name="cd_capture_loupe">Numune karesini yakala</string>
+
+    <string name="loupe_subtitle">Karanlık Oda Makro Optik Tezgahı</string>
+    <string name="loupe_camera_ready">Canlı makro akışı hazır</string>
+    <string name="loupe_stage_fallback">Optik Kalibrasyon Aşaması (canlı makro için kamerayı etkinleştirin)</string>
+    <string name="loupe_enable_camera">Kamerayı Etkinleştir</string>
+    <string name="loupe_zoom_label">Büyütme %1$dx</string>
+    <string name="loupe_raking_angle_label">Yanal Açı %1$d derece</string>
+    <string name="loupe_contrast_label">Kenar Kazancı %1$d</string>
+    <string name="loupe_filter_natural">Doğal</string>
+    <string name="loupe_filter_raking">Yanal Işık</string>
+    <string name="loupe_filter_invert">Ters Çevir</string>
+    <string name="loupe_filter_edge">Rölyef</string>
+    <string name="loupe_specimen_label">Referans Numune</string>
+    <string name="loupe_ai_inspect_btn">Yapay Zeka Çeşit &amp; Darphane İşareti Kontrolü</string>
+    <string name="loupe_ai_running">Darphane işareti ve kalıp kabartması inceleniyor...</string>
+    <string name="loupe_save_frame_btn">Albüme Kaydet</string>
+    <string name="loupe_captured_msg">Numune görüntüsü inceleme tezgahına kaydedildi</string>
+    <string name="loupe_ai_pro_upsell">Pro ile Gemini 2.5 Flash Darphane İşareti Denetleyicisinin Kilidini Açın</string>
+
+    <string name="ai_result_title">Gemini Makro Çeşit Teşhisi</string>
+    <string name="ai_mint_mark_heading">Darphane İşareti Değerlendirmesi</string>
+    <string name="ai_wear_points_heading">Yüksek Nokta Parlaklığı &amp; Aşınma</string>
+    <string name="ai_counterfeit_heading">Sahtecilik Teşhisi</string>
+    <string name="ai_suggested_band_heading">Önerilen Sheldon Bandı</string>
+    <string name="ai_variety_flag_heading">Kalıp Çeşit Bayrağı</string>
+    <string name="ai_source_live">Canlı Gemini 2.5 Flash</string>
+    <string name="ai_source_offline">Çevrimdışı Teşhis Kılavuzu</string>
+    <string name="ai_close">Kapat</string>
+
+    <string name="grade_title">Sheldon &amp; IBNS Derece Stüdyosu</string>
+    <string name="grade_mode_coin">Sikke Sheldon 1–70</string>
+    <string name="grade_mode_banknote">Kağıt Para IBNS 1–70</string>
+    <string name="grade_active_label">Seçilen Derece</string>
+    <string name="grade_wear_rubric_title">Yüksek Nokta Aşınma Teşhisi</string>
+    <string name="grade_mint_mark_guide_title">Darphane İşareti Konum Kılavuzu</string>
+    <string name="grade_specimen_title_label">Numune Adı (örn. 1921-S Morgan)</string>
+    <string name="grade_mint_mark_label">Darphane İşareti</string>
+    <string name="grade_year_label">Yıl</string>
+    <string name="grade_notes_label">İnceleme Notları</string>
+    <string name="grade_save_specimen_btn">Numuneyi Albüme Kaydet</string>
+    <string name="grade_saved_msg">Numune Albüm defterine kaydedildi</string>
+
+    <string name="bullion_title">Külçe Maden &amp; Çeşit Tezgahı</string>
+    <string name="bullion_intrinsic_floor">İçsel Maden Tabanı</string>
+    <string name="bullion_pure_metal_oz">Saf Metal Ağırlığı</string>
+    <string name="bullion_preset_coins">Hızlı Sikke Hazır Ayarları</string>
+    <string name="bullion_gross_weight_label">Brüt Ağırlık (g)</string>
+    <string name="bullion_purity_label">Ayar (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">Borsa Fiyatı (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">Yeni Numunede Ağırlığı Kullan</string>
+    <string name="bullion_variety_guide_title">Kalıp Çeşit &amp; VAM Kontrol Listesi</string>
+    <string name="bullion_variety_pro_hint">Pro, portföyünüzdeki doğrulanmış çeşit bulgularını takip eder</string>
+    <string name="bullion_variety_verified">Koleksiyonda Doğrulandı</string>
+
+    <string name="album_title">Nümizmatik Albüm Defteri</string>
+    <string name="album_search_hint">Yıl, darphane işareti veya çeşit ara</string>
+    <string name="album_filter_all">Tümü</string>
+    <string name="album_filter_coins">Sikkeler</string>
+    <string name="album_filter_banknotes">Kağıt Paralar</string>
+    <string name="album_filter_varieties">Çeşitler</string>
+    <string name="album_empty_title">Nümizmatik Kasanız Boş</string>
+    <string name="album_empty_body">İlk numunenizi çevrimdışı kaydetmek için makro büyüteç altında bir sikke inceleyin veya Sheldon merdiveninde bir derece kalibre edin.</string>
+    <string name="album_empty_cta">Sheldon Stüdyosunu Aç</string>
+    <string name="album_portfolio_title">Portföy Maden Analitiği</string>
+    <string name="album_total_specimens">Numuneler</string>
+    <string name="album_total_melt">Toplam Maden Tabanı</string>
+    <string name="album_export_csv">CSV Dışa Aktar</string>
+    <string name="album_export_json">JSON Dışa Aktar</string>
+    <string name="album_import_json">JSON İçe Aktar</string>
+    <string name="album_export_pdf">Satıcı PDF Sayfası (Pro)</string>
+    <string name="album_export_success">Dışa aktarım hazır: %1$s</string>
+    <string name="album_import_success">%1$d numune güvenle içe aktarıldı</string>
+    <string name="album_import_error">İçe aktarım reddedildi: geçersiz veya çok büyük yedek</string>
+    <string name="album_delete_title">Numune Silinsin mi?</string>
+    <string name="album_delete_body">%1$s yerel defterinizden kaldırırılsın mı?</string>
+    <string name="album_delete_confirm">Sil</string>
+    <string name="album_cancel">İptal</string>
+    <string name="album_sync_now">Buluta Eşitle</string>
+
+    <string name="settings_title">MintLoupe Stüdyo &amp; Pro</string>
+    <string name="settings_pro_card_title">MintLoupe Pro Stüdyo</string>
+    <string name="settings_pro_card_desc">Gemini 2.5 Flash çeşit teşhislerinin, çok cihazlı bulut yedeğinin, satıcı PDF sayfalarının ve portföy analitiğinin kilidini açın.</string>
+    <string name="settings_plan_monthly">Aylık — $3.99/ay</string>
+    <string name="settings_plan_yearly">Yıllık En İyi Değer — $24.99/yıl</string>
+    <string name="settings_plan_lifetime">Ömür Boyu Stüdyo Kilidi — $49.99</string>
+    <string name="settings_restore_purchases">Satın Alımları Geri Yükle</string>
+    <string name="settings_billing_status">Mağaza Durumu: %1$s</string>
+    <string name="settings_debug_pro_preview">Pro Önizlemeyi Hata Ayıkla / Test Et</string>
+    <string name="settings_debug_pro_desc">Canlı Play Store faturalandırması olmadan Pro özelliklerini çevrimdışı önizleyin</string>
+    <string name="settings_dynamic_color">Material You Dinamik Palet</string>
+    <string name="settings_dynamic_color_desc">Karanlık Oda Stüdyosu pirinç &amp; pas renklerini duvar kağıdı renkleriyle geçersiz kıl</string>
+    <string name="settings_cloud_title">İsteğe Bağlı Bulut Eşitleme (Kiracı Kimlik Doğrulaması)</string>
+    <string name="settings_cloud_signed_out">Yerel çevrimdışı kasa aktif. Cihazlar arasında eşitlemek için isteğe bağlı olarak giriş yapın.</string>
+    <string name="settings_cloud_signed_in">%1$s olarak giriş yapıldı</string>
+    <string name="settings_cloud_signin_btn">Google ile Giriş Yap</string>
+    <string name="settings_cloud_signout_btn">Çıkış Yap</string>
+    <string name="settings_privacy_note" formatted="false">Temel büyüteç, Sheldon kılavuzu, maden hesaplamaları ve yerel CSV dışa aktarımı her zaman reklamsız %100 çevrimdışı çalışır.</string>
+    <string name="settings_close">Bitti</string>
+</resources>

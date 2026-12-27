@@ -1,0 +1,10 @@
+MintLoupe adalah bangku optik makro kamar gelap dan studio grading terbaik untuk numismatis tingkat lanjut, kolektor koin, dan penggemar uang kertas.
+
+Fitur Utama:
+- Kaca Pembesar Makro dengan pencahayaan miring &amp; penguatan tepi
+- Rubrik grading koin Sheldon 1-70 &amp; uang kertas IBNS
+- Kalkulator peleburan intrinsik bullion &amp; daftar periksa varietas VAM
+- Buku besar album lokal dengan ekspor CSV/JSON &amp; analitik portofolio
+- Arsitektur offline-first, tanpa iklan, dan menjaga privasi sepenuhnya
+
+Buka pemeriksaan tanda mint Gemini 2.5 Flash &amp; sinkronisasi cloud dengan MintLoupe Pro Studio!

@@ -1,0 +1,32 @@
+package com.northfield.mintloupe
+
+import android.app.Application
+import com.northfield.mintloupe.data.billing.BillingRepository
+import com.northfield.mintloupe.data.export.DealerPdfGenerator
+import com.northfield.mintloupe.data.firebase.AiVarietyRepository
+import com.northfield.mintloupe.data.firebase.CloudSyncRepository
+import com.northfield.mintloupe.data.local.LocalVaultRepository
+import com.northfield.mintloupe.data.local.MintLoupeDatabase
+import com.northfield.mintloupe.data.local.PreferencesRepository
+
+class AppContainer(application: Application) {
+    val database: MintLoupeDatabase by lazy { MintLoupeDatabase.getInstance(application) }
+    val vaultRepository: LocalVaultRepository by lazy { LocalVaultRepository(database.specimenDao()) }
+    val preferencesRepository: PreferencesRepository by lazy { PreferencesRepository(application) }
+    val billingRepository: BillingRepository by lazy { BillingRepository(application) }
+    val cloudSyncRepository: CloudSyncRepository by lazy { CloudSyncRepository(application) }
+    val aiVarietyRepository: AiVarietyRepository by lazy { AiVarietyRepository(application) }
+    val dealerPdfGenerator: DealerPdfGenerator by lazy { DealerPdfGenerator(application) }
+}
+
+class MintLoupeApp : Application() {
+    lateinit var container: AppContainer
+        private set
+
+    override fun onCreate() {
+        super.onCreate()
+        container = AppContainer(this)
+        container.billingRepository.startConnectionAndSync()
+        container.cloudSyncRepository.refreshAuthState()
+    }
+}

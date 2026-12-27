@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_loupe"
+        android:shortcutId="open_loupe"
+        android:shortcutLongLabel="@string/shortcut_loupe_long"
+        android:shortcutShortLabel="@string/shortcut_loupe_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.northfield.mintloupe.MainActivity"
+            android:targetPackage="com.northfield.mintloupe">
+            <extra
+                android:name="route"
+                android:value="loupe" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_loupe"
+        android:shortcutId="open_grade"
+        android:shortcutLongLabel="@string/shortcut_grade_long"
+        android:shortcutShortLabel="@string/shortcut_grade_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.northfield.mintloupe.MainActivity"
+            android:targetPackage="com.northfield.mintloupe">
+            <extra
+                android:name="route"
+                android:value="grade" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_loupe"
+        android:shortcutId="open_bullion"
+        android:shortcutLongLabel="@string/shortcut_bullion_long"
+        android:shortcutShortLabel="@string/shortcut_bullion_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.northfield.mintloupe.MainActivity"
+            android:targetPackage="com.northfield.mintloupe">
+            <extra
+                android:name="route"
+                android:value="bullion" />
+        </intent>
+    </shortcut>
+</shortcuts>

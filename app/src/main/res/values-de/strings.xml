@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_loupe_label">Makro-Münzlupe</string>
+    <string name="shortcut_loupe_short">Lupe</string>
+    <string name="shortcut_loupe_long">Makro-Münzlupe öffnen</string>
+    <string name="shortcut_grade_short">Sheldon</string>
+    <string name="shortcut_grade_long">Sheldon-Graduierung öffnen</string>
+    <string name="shortcut_bullion_short">Schmelzwert</string>
+    <string name="shortcut_bullion_long">Edelmetall-Schmelzrechner öffnen</string>
+
+    <string name="nav_loupe">Lupe</string>
+    <string name="nav_grade">Graduierung</string>
+    <string name="nav_bullion">Edelmetall</string>
+    <string name="nav_album">Album</string>
+
+    <string name="badge_free">Kostenlose Bank</string>
+    <string name="badge_pro_active">Pro Studio</string>
+    <string name="badge_pro_preview">Pro-Vorschau</string>
+    <string name="cd_open_settings">Einstellungen &amp; Pro Studio öffnen</string>
+    <string name="cd_toggle_torch">Schräglicht-Taschenlampe umschalten</string>
+    <string name="cd_capture_loupe">Prüfungsbild aufnehmen</string>
+
+    <string name="loupe_subtitle">Optische Makro-Dunkelkammerbank</string>
+    <string name="loupe_camera_ready">Live-Makrofeed bereit</string>
+    <string name="loupe_stage_fallback">Optischer Kalibrierungstisch (Kamera für Live-Makro aktivieren)</string>
+    <string name="loupe_enable_camera">Kamera Aktivieren</string>
+    <string name="loupe_zoom_label">Vergrößerung %1$dx</string>
+    <string name="loupe_raking_angle_label">Schräglicht-Azimut %1$d°</string>
+    <string name="loupe_contrast_label">Kantenverstärkung %1$d</string>
+    <string name="loupe_filter_natural">Natürlich</string>
+    <string name="loupe_filter_raking">Schräglicht</string>
+    <string name="loupe_filter_invert">Invertiert</string>
+    <string name="loupe_filter_edge">Relief</string>
+    <string name="loupe_specimen_label">Referenzstück</string>
+    <string name="loupe_ai_inspect_btn">KI-Varianten- &amp; Prägestättenprüfung</string>
+    <string name="loupe_ai_running">Prägestätte und Stempelrelief werden geprüft...</string>
+    <string name="loupe_save_frame_btn">In Album Speichern</string>
+    <string name="loupe_captured_msg">Münz-Schnappschuss auf der Bank gespeichert</string>
+    <string name="loupe_ai_pro_upsell">Schalten Sie den Gemini 2.5 Flash Prüfer mit Pro frei</string>
+
+    <string name="ai_result_title">Gemini Makro-Varianten-Diagnose</string>
+    <string name="ai_mint_mark_heading">Prägestätten-Beurteilung</string>
+    <string name="ai_wear_points_heading">Glanz und Abnutzung an Höhepunkten</string>
+    <string name="ai_counterfeit_heading">Fälschungs-Diagnose</string>
+    <string name="ai_suggested_band_heading">Empfohlenes Sheldon-Band</string>
+    <string name="ai_variety_flag_heading">Stempelvarianten-Indikator</string>
+    <string name="ai_source_live">Live Gemini 2.5 Flash</string>
+    <string name="ai_source_offline">Offline-Diagnoserubrik</string>
+    <string name="ai_close">Schließen</string>
+
+    <string name="grade_title">Sheldon- &amp; IBNS-Graduierungsstudio</string>
+    <string name="grade_mode_coin">Münze Sheldon 1–70</string>
+    <string name="grade_mode_banknote">Banknote IBNS 1–70</string>
+    <string name="grade_active_label">Ausgewählter Grad</string>
+    <string name="grade_wear_rubric_title">Diagnose der Abnutzung an Höhepunkten</string>
+    <string name="grade_mint_mark_guide_title">Prägestätten-Positionierungsleitfaden</string>
+    <string name="grade_specimen_title_label">Objektbezeichnung (z. B. 1921-S Morgan)</string>
+    <string name="grade_mint_mark_label">Prägestätte</string>
+    <string name="grade_year_label">Jahr</string>
+    <string name="grade_notes_label">Prüfungsnotizen</string>
+    <string name="grade_save_specimen_btn">Objekt in Album Speichern</string>
+    <string name="grade_saved_msg">Objekt im Album-Ledger gespeichert</string>
+
+    <string name="bullion_title">Schmelzwert- &amp; Variantenbank</string>
+    <string name="bullion_intrinsic_floor">Inhärente Schmelzwertbasis</string>
+    <string name="bullion_pure_metal_oz">Reines Metallgewicht</string>
+    <string name="bullion_preset_coins">Münz-Schnellvorlagen</string>
+    <string name="bullion_gross_weight_label">Bruttogewicht (g)</string>
+    <string name="bullion_purity_label">Feingehalt (0.001–0.999)</string>
+    <string name="bullion_spot_price_label">Spotpreis (USD / ozt)</string>
+    <string name="bullion_apply_to_specimen">Gewicht für neues Objekt übernehmen</string>
+    <string name="bullion_variety_guide_title">Stempelvarianten- &amp; VAM-Checkliste</string>
+    <string name="bullion_variety_pro_hint">Pro verfolgt verifizierte Varianten in Ihrer Sammlung</string>
+    <string name="bullion_variety_verified">In Sammlung Verifiziert</string>
+
+    <string name="album_title">Numismatisches Album-Ledger</string>
+    <string name="album_search_hint">Jahr, Prägestätte oder Variante suchen</string>
+    <string name="album_filter_all">Alle</string>
+    <string name="album_filter_coins">Münzen</string>
+    <string name="album_filter_banknotes">Banknoten</string>
+    <string name="album_filter_varieties">Varianten</string>
+    <string name="album_empty_title">Ihr Numismatischer Tresor ist Leer</string>
+    <string name="album_empty_body">Untersuchen Sie eine Münze unter der Makrolupe oder kalibrieren Sie einen Grad, um Ihr erstes Objekt offline zu protokollieren.</string>
+    <string name="album_empty_cta">Sheldon Studio Öffnen</string>
+    <string name="album_portfolio_title">Edelmetall-Portfolioanalytik</string>
+    <string name="album_total_specimens">Objekte</string>
+    <string name="album_total_melt">Gesamtschmelzwert</string>
+    <string name="album_export_csv">CSV Exportieren</string>
+    <string name="album_export_json">JSON Exportieren</string>
+    <string name="album_import_json">JSON Importieren</string>
+    <string name="album_export_pdf">Händler-PDF-Blatt (Pro)</string>
+    <string name="album_export_success">Export bereit: %1$s</string>
+    <string name="album_import_success">%1$d Objekte sicher importiert</string>
+    <string name="album_import_error">Import abgelehnt: Ungültiges oder zu großes Backup</string>
+    <string name="album_delete_title">Objekt Löschen?</string>
+    <string name="album_delete_body">%1$s aus dem lokalen Ledger entfernen?</string>
+    <string name="album_delete_confirm">Löschen</string>
+    <string name="album_cancel">Abbrechen</string>
+    <string name="album_sync_now">Mit Cloud Synchronisieren</string>
+
+    <string name="settings_title">MintLoupe Studio &amp; Pro</string>
+    <string name="settings_pro_card_title">MintLoupe Pro Studio</string>
+    <string name="settings_pro_card_desc">Schalten Sie Gemini 2.5 Flash Varietätsdiagnostik, Cloud-Backup, Händler-PDF-Blätter und Portfolio-Analysen frei.</string>
+    <string name="settings_plan_monthly">Monatlich — $3.99/Mo.</string>
+    <string name="settings_plan_yearly">Jahres-Bestpreis — $24.99/Jahr</string>
+    <string name="settings_plan_lifetime">Lebenslanger Studio-Freischaltcode — $49.99</string>
+    <string name="settings_restore_purchases">Käufe Wiederherstellen</string>
+    <string name="settings_billing_status">Store-Status: %1$s</string>
+    <string name="settings_debug_pro_preview">Pro-Vorschau Testen / Debuggen</string>
+    <string name="settings_debug_pro_desc">Pro-Funktionen offline ohne Google Play Abrechnung testen</string>
+    <string name="settings_dynamic_color">Material You Dynamische Palette</string>
+    <string name="settings_dynamic_color_desc">Studio-Messing und -Grünspan durch Hintergrundfarben ersetzen</string>
+    <string name="settings_cloud_title">Optionale Cloud-Synchronisierung</string>
+    <string name="settings_cloud_signed_out">Lokaler Offline-Tresor aktiv. Optional anmelden zum Synchronisieren.</string>
+    <string name="settings_cloud_signed_in">Angemeldet als %1$s</string>
+    <string name="settings_cloud_signin_btn">Mit Google Anmelden</string>
+    <string name="settings_cloud_signout_btn">Abmelden</string>
+    <string name="settings_privacy_note" formatted="false">Kernlupe, Sheldon-Rubrik, Schmelzrechner und CSV-Export arbeiten 100% offline und werbefrei.</string>
+    <string name="settings_close">Fertig</string>
+</resources>

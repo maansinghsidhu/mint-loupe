@@ -1,0 +1,1 @@
+İlk sürüm: Karanlık oda makro büyüteci, Sheldon derecelendirme stüdyosu ve külçe maden hesaplayıcısı.

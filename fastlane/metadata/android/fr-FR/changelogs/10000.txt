@@ -1,0 +1,1 @@
+- Version initiale avec loupe macro, échelle Sheldon 1-70 et calcul de fonte hors-ligne.
