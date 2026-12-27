@@ -237,16 +237,11 @@ object NumismaticEngine {
     )
 
     fun sanitizeCsvCell(raw: String): String {
-        val normalized = raw.replace("\r\n", " ").replace('\n', ' ').replace('\r', ' ')
+        val normalized = raw.replace("\r\n", " ").replace('\n', ' ')
         val trimmedStart = normalized.trimStart()
-        val safe = if (
-            trimmedStart.isNotEmpty() &&
-            trimmedStart[0] in charArrayOf('=', '+', '-', '@', '\t', '\r')
-        ) {
-            "'$normalized"
-        } else {
-            normalized
-        }
+        val startsDangerous = (normalized.isNotEmpty() && normalized[0] in charArrayOf('\t', '\r')) ||
+            (trimmedStart.isNotEmpty() && trimmedStart[0] in charArrayOf('=', '+', '-', '@'))
+        val safe = if (startsDangerous) "'$normalized" else normalized
         val escaped = safe.replace("\"", "\"\"")
         return "\"$escaped\""
     }

@@ -53,7 +53,7 @@ class MintLoupeComposeUiTest {
 
     @Test
     fun sheldonLadderSave_andProAiInspection_endToEnd() {
-        launchShell()
+        val vm = launchShell()
 
         // Navigate to Grade Studio, step grade up, and save to Room Album
         composeRule.onNodeWithTag("nav_grade").performClick()
@@ -61,6 +61,9 @@ class MintLoupeComposeUiTest {
         composeRule.onNodeWithTag("txt_selected_grade").assertTextContains("MS-64", substring = true)
         composeRule.onNodeWithTag("input_specimen_title").performScrollTo().performTextReplacement("1889-CC Morgan")
         composeRule.onNodeWithTag("btn_save_specimen").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            vm.uiState.value.specimens.isNotEmpty()
+        }
         composeRule.waitForIdle()
 
         composeRule.onNodeWithTag("txt_album_count").assertTextContains("1", substring = true)
@@ -68,10 +71,16 @@ class MintLoupeComposeUiTest {
         // Enable Debug Pro Preview and run AI Mint-Mark Inspection
         composeRule.onNodeWithTag("btn_settings").performClick()
         composeRule.onNodeWithTag("switch_debug_pro").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            vm.uiState.value.isProActive
+        }
         composeRule.onNodeWithTag("btn_close_settings").performClick()
 
         composeRule.onNodeWithTag("nav_loupe").performClick()
         composeRule.onNodeWithTag("btn_ai_inspect").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            vm.uiState.value.workbench.latestAiResult != null
+        }
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("ai_result_source_badge").assertIsDisplayed()
         composeRule.onNodeWithTag("btn_close_ai_dialog").performClick()
