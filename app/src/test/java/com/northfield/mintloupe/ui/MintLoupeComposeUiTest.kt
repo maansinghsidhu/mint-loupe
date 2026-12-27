@@ -15,7 +15,6 @@ import com.northfield.mintloupe.MintLoupeApp
 import com.northfield.mintloupe.MintLoupeRootShell
 import com.northfield.mintloupe.data.local.MintLoupeDatabase
 import com.northfield.mintloupe.ui.theme.MintLoupeTheme
-import java.util.concurrent.Executor
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
@@ -32,8 +31,8 @@ class MintLoupeComposeUiTest {
         val app = ApplicationProvider.getApplicationContext<MintLoupeApp>()
         val db = Room.inMemoryDatabaseBuilder(app, MintLoupeDatabase::class.java)
             .allowMainThreadQueries()
-            .setQueryExecutor(Executor { it.run() })
-            .setTransactionExecutor(Executor { it.run() })
+            .setQueryExecutor { it.run() }
+            .setTransactionExecutor { it.run() }
             .build()
         val vm = MintLoupeViewModel(app, AppContainer(app, databaseOverride = db))
         composeRule.setContent {
@@ -80,12 +79,15 @@ class MintLoupeComposeUiTest {
 
         // Enable Debug Pro Preview and run AI Mint-Mark Inspection
         composeRule.onNodeWithTag("btn_settings").performClick()
+        composeRule.waitForIdle()
         composeRule.onNodeWithTag("switch_debug_pro").performScrollTo().performClick()
+        composeRule.waitForIdle()
         composeRule.waitUntil(timeoutMillis = 5_000) {
             Thread.sleep(15)
             vm.uiState.value.isProActive
         }
         composeRule.onNodeWithTag("btn_close_settings").performClick()
+        composeRule.waitForIdle()
 
         composeRule.onNodeWithTag("nav_loupe").performClick()
         composeRule.onNodeWithTag("btn_ai_inspect").performScrollTo().performClick()
