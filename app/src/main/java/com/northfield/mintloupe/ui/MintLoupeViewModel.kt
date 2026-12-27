@@ -30,6 +30,7 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.io.File
+import java.util.Locale
 import java.util.UUID
 
 enum class MintRoute(val route: String) {
@@ -123,13 +124,13 @@ class MintLoupeViewModel @JvmOverloads constructor(
     private val container: AppContainer = (application as MintLoupeApp).container,
 ) : AndroidViewModel(application) {
 
-    private val _workbench = MutableStateFlow(LoupeWorkbenchState())
+    private val workbenchFlow = MutableStateFlow(LoupeWorkbenchState())
     private val _snackbar = MutableStateFlow<String?>(null)
     val snackbar: StateFlow<String?> = _snackbar.asStateFlow()
 
     val uiState: StateFlow<MintLoupeUiState> = combine(
         combine(
-            _workbench,
+            workbenchFlow,
             container.preferencesRepository.preferencesFlow,
             container.billingRepository.state,
         ) { wb, prefs, bill -> Triple(wb, prefs, bill) },
@@ -154,7 +155,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
     )
 
     fun navigateTo(route: MintRoute) {
-        _workbench.update { it.copy(activeRoute = route) }
+        workbenchFlow.update { it.copy(activeRoute = route) }
     }
 
     fun navigateToRouteName(routeName: String?) {
@@ -165,32 +166,32 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun setZoomLevel(zoom: Float) {
-        _workbench.update { it.copy(zoomLevel = zoom.coerceIn(1f, 8f)) }
+        workbenchFlow.update { it.copy(zoomLevel = zoom.coerceIn(1f, 8f)) }
     }
 
     fun setRakingAngle(deg: Int) {
-        _workbench.update { it.copy(rakingAngleDeg = ((deg % 360) + 360) % 360) }
+        workbenchFlow.update { it.copy(rakingAngleDeg = ((deg % 360) + 360) % 360) }
     }
 
     fun setEdgeContrastGain(gain: Float) {
-        _workbench.update { it.copy(edgeContrastGain = gain.coerceIn(0f, 1f)) }
+        workbenchFlow.update { it.copy(edgeContrastGain = gain.coerceIn(0f, 1f)) }
     }
 
     fun setFilterMode(mode: OpticalFilterMode) {
-        _workbench.update { it.copy(filterMode = mode) }
+        workbenchFlow.update { it.copy(filterMode = mode) }
     }
 
     fun toggleTorch() {
-        _workbench.update { it.copy(torchEnabled = !it.torchEnabled) }
+        workbenchFlow.update { it.copy(torchEnabled = !it.torchEnabled) }
     }
 
     fun setCameraAvailable(available: Boolean) {
-        _workbench.update { it.copy(cameraAvailable = available) }
+        workbenchFlow.update { it.copy(cameraAvailable = available) }
     }
 
     fun selectSeries(seriesId: String) {
         val series = NumismaticEngine.coinCatalog().firstOrNull { it.id == seriesId } ?: return
-        _workbench.update {
+        workbenchFlow.update {
             it.copy(
                 selectedSeriesId = series.id,
                 activePreset = series.defaultPreset,
@@ -205,11 +206,11 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun setSpecimenKind(kind: SpecimenKind) {
-        _workbench.update { it.copy(specimenKind = kind) }
+        workbenchFlow.update { it.copy(specimenKind = kind) }
     }
 
     fun setSheldonScore(score: Int) {
-        _workbench.update { it.copy(sheldonScore = score.coerceIn(1, 70)) }
+        workbenchFlow.update { it.copy(sheldonScore = score.coerceIn(1, 70)) }
     }
 
     fun updateSpecimenForm(
@@ -218,7 +219,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
         year: String? = null,
         notes: String? = null,
     ) {
-        _workbench.update { current ->
+        workbenchFlow.update { current ->
             current.copy(
                 specimenTitleInput = title ?: current.specimenTitleInput,
                 mintMarkInput = mintMark ?: current.mintMarkInput,
@@ -229,7 +230,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun selectMetalPreset(preset: MetalPreset) {
-        _workbench.update {
+        workbenchFlow.update {
             it.copy(
                 activePreset = preset,
                 grossGramsInput = preset.defaultGrossGrams.toString(),
@@ -244,7 +245,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
         purity: String? = null,
         spotPrice: String? = null,
     ) {
-        _workbench.update { current ->
+        workbenchFlow.update { current ->
             current.copy(
                 grossGramsInput = grossGrams ?: current.grossGramsInput,
                 purityInput = purity ?: current.purityInput,
@@ -254,8 +255,8 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun applyBullionToNewSpecimen() {
-        val wb = _workbench.value
-        _workbench.update {
+        val wb = workbenchFlow.value
+        workbenchFlow.update {
             it.copy(
                 activeRoute = MintRoute.GRADE,
                 specimenTitleInput = "${wb.activePreset.label} Specimen",
@@ -291,7 +292,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
         )
         viewModelScope.launch {
             container.vaultRepository.saveSpecimen(record)
-            _workbench.update { it.copy(notesInput = "", activeRoute = MintRoute.ALBUM) }
+            workbenchFlow.update { it.copy(notesInput = "", activeRoute = MintRoute.ALBUM) }
             postMessage(successMessage)
         }
     }
@@ -337,15 +338,15 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun updateAlbumSearch(query: String) {
-        _workbench.update { it.copy(albumSearchQuery = query) }
+        workbenchFlow.update { it.copy(albumSearchQuery = query) }
     }
 
     fun setAlbumFilter(filter: AlbumFilter) {
-        _workbench.update { it.copy(albumFilter = filter) }
+        workbenchFlow.update { it.copy(albumFilter = filter) }
     }
 
     fun openSettingsSheet(open: Boolean) {
-        _workbench.update { it.copy(showSettingsSheet = open) }
+        workbenchFlow.update { it.copy(showSettingsSheet = open) }
     }
 
     fun setDynamicColor(enabled: Boolean) {
@@ -379,12 +380,12 @@ class MintLoupeViewModel @JvmOverloads constructor(
     fun runAiVarietyInspection(upsellMessage: String) {
         val state = uiState.value
         if (!state.isProActive) {
-            _workbench.update { it.copy(showSettingsSheet = true) }
+            workbenchFlow.update { it.copy(showSettingsSheet = true) }
             postMessage(upsellMessage)
             return
         }
-        if (_workbench.value.isAiInspecting) return
-        _workbench.update { it.copy(isAiInspecting = true) }
+        if (workbenchFlow.value.isAiInspecting) return
+        workbenchFlow.update { it.copy(isAiInspecting = true) }
         viewModelScope.launch {
             val bitmap = renderOpticalCalibrationBitmap(state.workbench.rakingAngleDeg)
             val result = container.aiVarietyRepository.inspectSpecimen(
@@ -396,7 +397,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
                 specimenBitmap = bitmap,
             )
             bitmap.recycle()
-            _workbench.update {
+            workbenchFlow.update {
                 it.copy(
                     isAiInspecting = false,
                     latestAiResult = result,
@@ -406,7 +407,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
     }
 
     fun dismissAiResult() {
-        _workbench.update { it.copy(latestAiResult = null) }
+        workbenchFlow.update { it.copy(latestAiResult = null) }
     }
 
     fun exportCsv(onReady: (File, String) -> Unit) {
@@ -415,7 +416,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
             val csv = NumismaticEngine.exportAlbumCsv(records)
             container.dealerPdfGenerator.writeExportText("MintLoupe_Album.csv", csv)
                 .onSuccess { file ->
-                    _workbench.update { it.copy(latestExportFile = file) }
+                    workbenchFlow.update { it.copy(latestExportFile = file) }
                     onReady(file, "text/csv")
                 }
         }
@@ -427,7 +428,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
             val payload = NumismaticEngine.exportAlbumJson(records)
             container.dealerPdfGenerator.writeExportText("MintLoupe_Backup.json", payload)
                 .onSuccess { file ->
-                    _workbench.update { it.copy(latestExportFile = file) }
+                    workbenchFlow.update { it.copy(latestExportFile = file) }
                     onReady(file, "application/json")
                 }
         }
@@ -436,14 +437,14 @@ class MintLoupeViewModel @JvmOverloads constructor(
     fun exportDealerPdf(proRequiredMessage: String, onReady: (File, String) -> Unit) {
         val state = uiState.value
         if (!state.isProActive) {
-            _workbench.update { it.copy(showSettingsSheet = true) }
+            workbenchFlow.update { it.copy(showSettingsSheet = true) }
             postMessage(proRequiredMessage)
             return
         }
         viewModelScope.launch {
             container.dealerPdfGenerator.generateDealerCatalogPdf(state.specimens)
                 .onSuccess { file ->
-                    _workbench.update { it.copy(latestExportFile = file) }
+                    workbenchFlow.update { it.copy(latestExportFile = file) }
                     onReady(file, "application/pdf")
                 }
         }
@@ -458,7 +459,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
             val parsed = NumismaticEngine.importAlbumJson(bytes.toString(Charsets.UTF_8))
             parsed.onSuccess { list ->
                 container.vaultRepository.importSpecimens(list)
-                postMessage(String.format(successFormat, list.size))
+                postMessage(String.format(Locale.getDefault(), successFormat, list.size))
             }.onFailure {
                 postMessage(errorMsg)
             }
@@ -481,7 +482,7 @@ class MintLoupeViewModel @JvmOverloads constructor(
     fun syncCloudNow(proRequiredMessage: String) {
         val state = uiState.value
         if (!state.isProActive) {
-            _workbench.update { it.copy(showSettingsSheet = true) }
+            workbenchFlow.update { it.copy(showSettingsSheet = true) }
             postMessage(proRequiredMessage)
             return
         }

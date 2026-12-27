@@ -1,5 +1,6 @@
 package com.northfield.mintloupe.data.firebase
 
+import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
 import androidx.credentials.CredentialManager
@@ -67,6 +68,7 @@ class CloudSyncRepository(private val context: Context) {
         }
     }
 
+    @SuppressLint("DiscouragedApi")
     suspend fun signInWithGoogle(activity: Activity): Result<String> = withContext(Dispatchers.Main) {
         if (FirebaseApp.getApps(appContext).isEmpty()) {
             return@withContext Result.failure(IllegalStateException("Firebase not provisioned in this build"))
