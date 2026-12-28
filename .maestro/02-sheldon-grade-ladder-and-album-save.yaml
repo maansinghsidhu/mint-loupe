@@ -14,15 +14,22 @@ appId: com.northfield.mintloupe
     element:
       id: "input_specimen_title"
     direction: DOWN
+    speed: 60
+    visibilityPercentage: 70
 - tapOn:
     id: "input_specimen_title"
 - eraseText: 30
 - inputText: "1893-S Morgan"
 - hideKeyboard
+- swipe:
+    start: "50%, 80%"
+    end: "50%, 25%"
 - scrollUntilVisible:
     element:
       id: "btn_save_specimen"
     direction: DOWN
+    speed: 60
+    visibilityPercentage: 70
 - tapOn:
     id: "btn_save_specimen"
 - assertVisible:

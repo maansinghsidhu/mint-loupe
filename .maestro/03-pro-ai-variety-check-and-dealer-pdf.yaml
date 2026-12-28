@@ -5,10 +5,15 @@ appId: com.northfield.mintloupe
 # Save a specimen first so Dealer PDF has real inventory data
 - tapOn:
     id: "nav_grade"
+- swipe:
+    start: "50%, 80%"
+    end: "50%, 25%"
 - scrollUntilVisible:
     element:
       id: "btn_save_specimen"
     direction: DOWN
+    speed: 60
+    visibilityPercentage: 70
 - tapOn:
     id: "btn_save_specimen"
 - assertVisible:
@@ -20,20 +25,21 @@ appId: com.northfield.mintloupe
     element:
       id: "switch_debug_pro"
     direction: DOWN
+    speed: 60
+    visibilityPercentage: 70
 - tapOn:
     id: "switch_debug_pro"
 - scrollUntilVisible:
     element:
       id: "btn_close_settings"
     direction: UP
+    speed: 60
+    visibilityPercentage: 70
 - tapOn:
     id: "btn_close_settings"
 # Run Pro AI Variety Check in Loupe
 - tapOn:
     id: "nav_loupe"
-- swipe:
-    start: "50%, 82%"
-    end: "50%, 55%"
 - assertVisible:
     id: "btn_ai_inspect"
 - tapOn:
@@ -48,6 +54,7 @@ appId: com.northfield.mintloupe
     id: "nav_album"
 - tapOn:
     id: "btn_export_pdf"
+- waitForAnimationToEnd
 - takeScreenshot: "03-dealer-pdf-export"
 - pressKey: back
 - assertVisible:

@@ -262,5 +262,6 @@ fun GradeStudioScreen(
             Spacer(Modifier.width(8.dp))
             Text(stringResource(R.string.grade_save_specimen_btn))
         }
+        Spacer(Modifier.height(24.dp))
     }
 }
