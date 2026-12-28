@@ -51,9 +51,11 @@ fun CameraMacroPreview(
         val providerFuture = ProcessCameraProvider.getInstance(context)
         val executor = ContextCompat.getMainExecutor(context)
         var activeProvider: ProcessCameraProvider? = null
+        var isDisposed = false
 
         providerFuture.addListener(
             {
+                if (isDisposed) return@addListener
                 runCatching {
                     val provider = providerFuture.get()
                     activeProvider = provider
@@ -85,6 +87,7 @@ fun CameraMacroPreview(
         )
 
         onDispose {
+            isDisposed = true
             runCatching { activeProvider?.unbindAll() }
             boundCamera = null
         }
