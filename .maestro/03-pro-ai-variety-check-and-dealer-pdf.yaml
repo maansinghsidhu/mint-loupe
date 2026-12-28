@@ -31,10 +31,11 @@ appId: com.northfield.mintloupe
 # Run Pro AI Variety Check in Loupe
 - tapOn:
     id: "nav_loupe"
-- scrollUntilVisible:
-    element:
-      id: "btn_ai_inspect"
-    direction: DOWN
+- swipe:
+    start: "50%, 82%"
+    end: "50%, 55%"
+- assertVisible:
+    id: "btn_ai_inspect"
 - tapOn:
     id: "btn_ai_inspect"
 - assertVisible:

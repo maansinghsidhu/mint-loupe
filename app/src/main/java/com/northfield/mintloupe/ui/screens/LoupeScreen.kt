@@ -254,6 +254,51 @@ fun LoupeScreen(
             }
         }
 
+        // Primary Loupe Actions: AI Variety Check + Log Frame
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            OutlinedButton(
+                onClick = { viewModel.logQuickFrameFromLoupe(capturedMsg) },
+                modifier = Modifier
+                    .weight(1f)
+                    .heightIn(min = 50.dp)
+                    .testTag("btn_log_frame"),
+            ) {
+                Icon(Icons.Default.BookmarkAdd, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(6.dp))
+                Text(stringResource(R.string.loupe_save_frame_btn))
+            }
+
+            Button(
+                onClick = { viewModel.runAiVarietyInspection(upsellMsg) },
+                enabled = !wb.isAiInspecting,
+                modifier = Modifier
+                    .weight(1.2f)
+                    .heightIn(min = 50.dp)
+                    .testTag("btn_ai_inspect"),
+            ) {
+                if (wb.isAiInspecting) {
+                    CircularProgressIndicator(
+                        modifier = Modifier.size(18.dp),
+                        strokeWidth = 2.dp,
+                        color = MaterialTheme.colorScheme.onPrimary,
+                    )
+                } else {
+                    Icon(Icons.Default.AutoAwesome, contentDescription = null, modifier = Modifier.size(18.dp))
+                }
+                Spacer(Modifier.width(6.dp))
+                Text(
+                    text = if (wb.isAiInspecting) {
+                        stringResource(R.string.loupe_ai_running)
+                    } else {
+                        stringResource(R.string.loupe_ai_inspect_btn)
+                    },
+                )
+            }
+        }
+
         // Raking-light azimuth & edge-contrast sliders
         Card(
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
@@ -298,51 +343,6 @@ fun LoupeScreen(
                     onClick = { viewModel.selectSeries(series.id) },
                     label = { Text(series.name) },
                     modifier = Modifier.testTag("series_${series.id}"),
-                )
-            }
-        }
-
-        // Primary Loupe Actions: AI Variety Check + Log Frame
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
-        ) {
-            OutlinedButton(
-                onClick = { viewModel.logQuickFrameFromLoupe(capturedMsg) },
-                modifier = Modifier
-                    .weight(1f)
-                    .heightIn(min = 50.dp)
-                    .testTag("btn_log_frame"),
-            ) {
-                Icon(Icons.Default.BookmarkAdd, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp))
-                Text(stringResource(R.string.loupe_save_frame_btn))
-            }
-
-            Button(
-                onClick = { viewModel.runAiVarietyInspection(upsellMsg) },
-                enabled = !wb.isAiInspecting,
-                modifier = Modifier
-                    .weight(1.2f)
-                    .heightIn(min = 50.dp)
-                    .testTag("btn_ai_inspect"),
-            ) {
-                if (wb.isAiInspecting) {
-                    CircularProgressIndicator(
-                        modifier = Modifier.size(18.dp),
-                        strokeWidth = 2.dp,
-                        color = MaterialTheme.colorScheme.onPrimary,
-                    )
-                } else {
-                    Icon(Icons.Default.AutoAwesome, contentDescription = null, modifier = Modifier.size(18.dp))
-                }
-                Spacer(Modifier.width(6.dp))
-                Text(
-                    text = if (wb.isAiInspecting) {
-                        stringResource(R.string.loupe_ai_running)
-                    } else {
-                        stringResource(R.string.loupe_ai_inspect_btn)
-                    },
                 )
             }
         }
